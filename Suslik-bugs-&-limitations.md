@@ -79,4 +79,6 @@ void example1(loc x)
 }
 ```
 
+This does not cover the case where the predicate closes over a variable, however.
+
 [^1]: Note that name mangling would likely need to be used in a robust implementation of this preprocessing step, but here has been omitted and more readable names have been given.
