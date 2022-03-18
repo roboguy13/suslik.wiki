@@ -4,6 +4,10 @@
 | :heavy_check_mark:| Implemented |
 | :x: | Do not implement |
 
+| Name | Status |
+| --- | --- |
+| [Sortedness property](#sortedness-property) | :clock9: Ongoing research |
+
 # Example ideas for program repair
 
 ## Sortedness property <a id="sortedness-property"> </a>
