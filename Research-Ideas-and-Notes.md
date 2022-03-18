@@ -48,7 +48,7 @@ upgrade_B : B -> B'      to_B : B' -> B
 such that the following two triangles both commute (this is an example of [the concept of a section and retraction](https://en.wikipedia.org/wiki/Section_(category_theory))):
 
 ```
-       upgrade_A               upgrade_B
+       upgrade_A                upgrade_B
         A ---> A'                B ---> B'
          \     | to_A             \     | to_B
        id \    v                id \    v
