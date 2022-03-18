@@ -1,18 +1,18 @@
 | Symbol | Meaning |
 | --- | --- |
-| :book: | Ongoing research |
+| :clock9: | Ongoing implementation |
 | :heavy_check_mark:| Implemented |
 | :x: | Do not implement |
 
 | Name | Status |
 | --- | --- |
-| [Budget example](#budget) | :book: Ongoing research |
-| [Network session example](#network-session) | :book: Ongoing research |
-| [Sortedness property](#sortedness-property) | :book: Ongoing research |
-| [List summation](#list-sum) | :book: Ongoing research |
-| [N-queens](#n-queens) | :book: Ongoing research |
-| [Red-black tree](#red-black-tree) | :book: Ongoing research |
-| [Tower of Hanoi solver](#hanoi) | :book: Ongoing research |
+| [Budget example](#budget) | :clock9: Ongoing research |
+| [Network session example](#network-session) | :clock9: Ongoing research |
+| [Sortedness property](#sortedness-property) | :clock9: Ongoing research |
+| [List summation](#list-sum) | :clock9: Ongoing research |
+| [N-queens](#n-queens) | :clock9: Ongoing research |
+| [Red-black tree](#red-black-tree) | :clock9: Ongoing research |
+| [Tower of Hanoi solver](#hanoi) | :clock9: Ongoing research |
 
 # Example ideas for program repair
 
