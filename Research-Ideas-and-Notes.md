@@ -12,7 +12,7 @@
 
 # <a id="prepare-fusion"> </a> Setting the stage for fusion & deforestation in Suslik program repair
 
-[Fusion](https://www.cs.ox.ac.uk/people/ralf.hinze/publications/IFL10.pdf) is a technique for eliminating intermediate data structures, particularly those which are generated and then immediately consumed.
+[Fusion](https://www.cs.ox.ac.uk/people/ralf.hinze/publications/IFL10.pdf) is a technique for eliminating intermediate data structures, particularly those which are consumed immediately after they are generated.
 
 ## Description of the problem
 
