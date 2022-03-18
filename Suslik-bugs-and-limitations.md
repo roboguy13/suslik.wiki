@@ -55,7 +55,7 @@ void example1(loc x)
 
 This takes in a list of values greater than 3 and changes the list to contain only even numbers (one possible implementation is to simply multiply every element by 2). The restriction on the precondition is just for the sake of demonstration, to have two different constraints.
 
-This example could be "preprocessed" to generate the following Suslik code[^1]:
+This example could be "preprocessed" to generate the following Suslik code that only has “first-order” predicates[^1]:
 
 ```
 predicate pred_list_gt_3(loc x, set vals)
