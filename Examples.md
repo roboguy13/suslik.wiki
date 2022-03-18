@@ -6,15 +6,17 @@
 
 | Name | Status |
 | --- | --- |
+| [Budget example](#budget) | :clock9: Ongoing research |
+| [Network session example](#network-session) | :clock9: Ongoing research |
 | [Sortedness property](#sortedness-property) | :clock9: Ongoing research |
 
 # Example ideas for program repair
 
-## Budget example
+## Budget example <a name="budget"> </a>
 
 COLA adjustment example from [this paper](https://arxiv.org/abs/1904.13049). There is a redundant field in the data structure that exists to express another "view" into the data (looking at it in terms of weeks vs days).
 
-## Network session example
+## Network session example <a name="network-session"> </a>
 
 From [this paper](https://www.cs.sfu.ca/~yuepeng/pubs/pldi21.pdf). A new, redundant, field is added to a data structure to improve efficiency.
 
