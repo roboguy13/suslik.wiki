@@ -45,7 +45,7 @@ upgrade_A : A -> A'      to_A : A' -> A
 upgrade_B : B -> B'      to_B : B' -> B
 ```
 
-such that the following two triangles both commute:
+such that the following two triangles both commute (this is an example of [the concept of a section and retraction](https://en.wikipedia.org/wiki/Section_(category_theory))):
 
 ```
        upgrade_A              upgrade_B
