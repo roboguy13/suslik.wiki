@@ -12,14 +12,14 @@
 
 # Example ideas for program repair
 
-## Budget example <a name="budget"> </a>
+## <a name="budget"> </a> Budget example
 
 COLA adjustment example from [this paper](https://arxiv.org/abs/1904.13049). There is a redundant field in the data structure that exists to express another "view" into the data (looking at it in terms of weeks vs days).
 
-## Network session example <a name="network-session"> </a>
+## <a name="network-session"> </a> Network session example
 
 From [this paper](https://www.cs.sfu.ca/~yuepeng/pubs/pldi21.pdf). A new, redundant, field is added to a data structure to improve efficiency.
 
-## Sortedness property <a id="sortedness-property"> </a>
+## <a id="sortedness-property"> </a> Sortedness property
 
 Convert to and from a sorted data structure (for example, a sorted list or a binary search tree) to an unsorted data structure (for example, a stack). Assume sortedness. The program should break when using the unsorted data structure. Next, find a way to patch the program automatically.
