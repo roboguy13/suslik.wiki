@@ -156,7 +156,7 @@ predicate budget(loc x, relation dayUpdate, set dayVals, set weekVals)
 }
 
 void adjustForCOLA(loc x, int cola)
-  { budget(x, (λ(new_d, old_d). new_d == old_d), dayVals, weekVals) }
+  { budget(x, (λ(new_d, old_d). new_d == old_d),      dayVals,  weekVals) }
   { budget(x, (λ(new_d, old_d). new_d == cola*old_d), dayVals1, weekVals1) }
 { ?? }
 ```
