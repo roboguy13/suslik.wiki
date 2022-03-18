@@ -73,3 +73,42 @@ void f'(loc x)
 ```
 
 (Where the `*_M` versions of the functions mutate the value at the memory location that their argument points to. These impure procedures are for demonstration purposes, here.)
+
+The approach often taken for fusion is to use a system of rewrite rules. This cannot be easily applied to Suslik in its original form, as it is expression-based and assumes purity. However, it could be applied to monadic expressions and there is a potential straightforward transformation from Suslik code into a monadic representation.
+
+Then, rewrite rules can be expressed in terms of this monadic representation. This is similar to the approach taken in [the paper by Mark Grebe, Andy Gill and me (David) on rewriting a shallow DSL](https://dl.acm.org/doi/10.1145/3136040.3136048) (in particular, see the last rewrite rule at the end of page 5).
+
+## A simple monadic representation of Suslik code
+
+Consider the example
+
+    void swap(loc x, loc y)
+    {
+      let a2 = *x;
+      let b2 = *y;
+      *y = a2;
+      *x = b2;
+    }
+
+This can be translated to
+
+    swapM x y = do
+      a2 <- read x
+      b2 <- read y
+      write y a2
+      write x b2
+
+        |
+        | Desugaring to (>>=)
+        |
+        v
+
+    swapM' x y =
+      read x >>= \a2 ->
+      read y >>= \b2 ->
+      write y a2 >>= \() ->
+      write x b2
+
+## Some rewrite rules
+
+To prepare to fuse, we need to get applications of a pair of conversion functions to be "close together."
