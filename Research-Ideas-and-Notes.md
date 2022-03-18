@@ -115,6 +115,8 @@ This can be translated to
       write y a2 >>= \() ->
       write x b2
 
+It is worth noting that this does not, in its current form, track the separation logic aspect (pre-/post-conditions, etc). It is possible that it could be extended to keep track of this. This could be useful so that we can avoid duplicating work (if the new data structure has some constraint which we know is already solved, we don't need to try to maintain the constraint again).
+
 ## Some rewrite rules
 
 To prepare to fuse, we need to get applications of a pair of conversion functions to be "close together." Also, note that without any fusion specific to the data structures involved, we can eliminate any `to_A(upgrade_A(x))` and simply replace it with `x` (see the previously mentioned commuting triangles).
