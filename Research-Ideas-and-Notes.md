@@ -139,15 +139,13 @@ Generally, we will want to move `to_A` outwards and move `upgrade_A` inwards, su
         ==>
       if c then upgrade_A(x) else upgrade_A(y)
 
-The interaction between `(>>=)` and these two conversion functions is also significantly important. We can take the approach described in the [previously mentioned paper by Mark, Andy and me (David)](https://dl.acm.org/doi/10.1145/3136040.3136048) (see the end of page 5), and use these rewrite rules:
+The interaction between `(>>=)` and these two conversion functions is also significantly important. We can take the approach described in the [previously mentioned paper by Mark, Andy and me (David)](https://dl.acm.org/doi/10.1145/3136040.3136048) (see the end of page 5), and use this rewrite rule:
 
       fmap upgrade_A x >>= k
         ==>
       x >>= (k . upgrade_A)
 
-      x >>= (fmap to_A . k)
-        ==>
-      fmap to_A x >>= k
+A corresponding rule for `to_A` will need to be formulated as well.
 
 In addition to the previously mentioned paper, also see [this paper](https://link.springer.com/chapter/10.1007/978-3-030-67438-0_2) by me (David), Mark and Andy and [the corresponding talk](https://www.youtube.com/watch?v=RaHdxf0UK0E) for an example of a (non-monadic, in this case) transformation of an EDSL where a function similar to `to_A` gets moved in one way and a function similar to `upgrade_A` gets moved in a different way.
 
