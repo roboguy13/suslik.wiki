@@ -176,3 +176,11 @@ read x >>= (\y -> write z (to_A (upgrade_A y)) >> k)
   ==>   { "to_A . upgrade_A = id" }
 read x >>= (\y -> write z y >> k)
 ```
+
+The SuSLik code fragment corresponding to the result of these rewrites is
+
+    let y = *x;
+    *z = y;
+    ...
+
+Observe that the calls to the data structure translation functions have been eliminated.
