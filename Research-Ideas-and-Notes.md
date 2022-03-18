@@ -149,7 +149,7 @@ The interaction between `(>>=)` and these two conversion functions is also signi
         ==>
       fmap to_A x >>= k
 
-In addition to the previously mentioned paper, also see [this paper](https://link.springer.com/chapter/10.1007/978-3-030-67438-0_2) by me (David), Mark and Andy and [the corresponding talk](https://www.youtube.com/watch?v=RaHdxf0UK0E) for an example of a (non-monadic, in this case) DSL where a function similar to `to_A` gets moved in one why and a function similar to `upgrade_A` gets moved in a different way.
+In addition to the previously mentioned paper, also see [this paper](https://link.springer.com/chapter/10.1007/978-3-030-67438-0_2) by me (David), Mark and Andy and [the corresponding talk](https://www.youtube.com/watch?v=RaHdxf0UK0E) for an example of a (non-monadic, in this case) transformation of an EDSL where a function similar to `to_A` gets moved in one way and a function similar to `upgrade_A` gets moved in a different way.
 
 To give a toy, but concrete, example of these transformations being applied consider the pseudo-Suslik code fragment (note that `upgrade_A` and `to_A` are pure functions, and therefore cannot be directly implemented in Suslik in the exact form given here)
 
