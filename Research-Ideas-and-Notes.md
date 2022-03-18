@@ -88,7 +88,7 @@ This may not be the most efficient way, however. Among the possible reasons:
 4. Maybe *all* of the appropriate updates are performed by `f` and `upgrade_B_M` is not needed at all.
 
 
-The approach often taken for fusion is to use a system of rewrite rules. This cannot be easily applied to Suslik in its original form, since such rewrite rules are usually expression-based and assume purity. However, it could be applied to monadic expressions and there is a potential straightforward transformation from Suslik code into a monadic representation.
+The approach often taken for fusion is to use a system of rewrite rules. This cannot be easily applied to Suslik in its original form, since such rewrite rules are usually expression-based and assume purity. However, rewrites could be applied to monadic expressions and there is a potential straightforward transformation from Suslik code into a monadic representation.
 
 Then, rewrite rules can be expressed in terms of this monadic representation. This is similar to the approach taken in [the paper by Mark Grebe, Andy Gill and me (David) on rewriting a shallow DSL](https://dl.acm.org/doi/10.1145/3136040.3136048) (in particular, see the last rewrite rule at the end of page 5).
 
