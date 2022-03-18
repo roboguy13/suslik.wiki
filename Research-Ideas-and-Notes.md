@@ -78,6 +78,11 @@ void f'(loc x)
 }
 ```
 
+This may not be the most efficient way, however. Among the possible reasons:
+
+1. Perhaps the `to_A_M` call is never needed and `f` also works with the original `A` structure
+2. Maybe part of the updates performed by `upgrade_B_M` are already performed by `f`. Also, maybe this is the case in one branch of an `if`, but not the other branch.
+
 (Where the `*_M` versions of the functions mutate the value at the memory location that their argument points to. These impure procedures are for demonstration purposes, here.)
 
 The approach often taken for fusion is to use a system of rewrite rules. This cannot be easily applied to Suslik in its original form, as it is expression-based and assumes purity. However, it could be applied to monadic expressions and there is a potential straightforward transformation from Suslik code into a monadic representation.
