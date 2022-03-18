@@ -2,7 +2,7 @@
 | --- | --- |
 | :book: | Ongoing research |
 | :clock9: | Ongoing implementation |
-| :heavy_check_mark: | Implemented |
+| :heavy_check_mark: | Implemented fix |
 | :large_blue_diamond: | Working as intended |
 
 | Name | Kind | Status |
