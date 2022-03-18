@@ -1,10 +1,17 @@
+| Section | Status |
+| --- | --- |
+| [Sortedness example](#sortedness-property) | :clock9: Ongoing research |
+| [Develop approach for fusion in Suslik repair](#prepare-fusion) | :clock9: Ongoing research |
+
+
+
 # Example ideas for program repair
 
-## Sortedness property
+## [Sortedness property](#sortedness-property)
 
 Convert to and from a sorted data structure (for example, a sorted list or a binary search tree) to an unsorted data structure (for example, a stack). Assume sortedness. The program should break when using the unsorted data structure. Next, find a way to patch the program automatically.
 
-# Setting the stage for fusion & deforestation in Suslik program repair
+# [Setting the stage for fusion & deforestation in Suslik program repair](#prepare-fusion)
 
 [Fusion](https://www.cs.ox.ac.uk/people/ralf.hinze/publications/IFL10.pdf) is a technique for eliminating intermediate data structures, particularly those which are generated and then immediately consumed.
 
