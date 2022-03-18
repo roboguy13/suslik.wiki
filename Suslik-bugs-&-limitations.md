@@ -29,8 +29,11 @@ For instance, consider the following code using the above definition of `pred_li
 
 ```
 void example1(loc x)
-  { pred_list((λv. v > 3), x) }
-  { pred_list((λv. v % 2 == 0), x) }
+  { pred_list((λv. v > 3), x, vals1) }
+  {  ... maybe something goes here to relate vals1 and vals2 ...
+       ;
+     pred_list((λv. v % 2 == 0), x, vals2)
+  }
 {
   ??
 }
@@ -41,7 +44,7 @@ This takes in a list of values greater than 3 and changes the list to contain on
 This example could be "preprocessed" to generate the following Suslik code[^1]:
 
 ```
-predicate pred_list_gt_3
+predicate pred_list_gt_3(loc x, set vals)
 {
 | x == 0 => { vals =i {} ; emp }
 | not (x == 0) =>
@@ -52,11 +55,11 @@ predicate pred_list_gt_3
     [x, 2] **
     x :-> v **
     x :-> nxt **
-    pred_list_gt_3(p, nxt, vals1)
+    pred_list_gt_3(nxt, vals1)
   }
 }
 
-predicate pred_list_even
+predicate pred_list_even(loc x, set vals)
 {
 | x == 0 => { vals =i {} ; emp }
 | not (x == 0) =>
@@ -67,18 +70,48 @@ predicate pred_list_even
     [x, 2] **
     x :-> v **
     x :-> nxt **
-    pred_list_even(p, nxt, vals1)
+    pred_list_even(nxt, vals1)
   }
 }
 
 void example1(loc x)
-  { pred_list_gt_3(x) }
-  { pred_list_even(x) }
+  { pred_list_gt_3(x, vals1) }
+  { pred_list_even(x, vals2) }
 {
   ??
 }
 ```
 
 This does not cover the case where the predicate closes over a variable, however.
+
+Consider
+
+```
+void removeLessThan(int minVal, loc x)
+  { list(x, vals1) }
+  { pred_list((λv. v >= minVal), x, vals2) }
+{
+  ...
+}
+```
+
+One potential solution is to expand the above transformation to include any variables that are closed over, for example by generating this:
+
+```
+predicate pred_list_ge(int minVal, loc x, set vals)
+{
+| x == 0 => { vals =i {} ; emp }
+| not (x == 0) =>
+  {
+    vals =i {v} ++ vals1
+    && v >= minVal
+      ;
+    [x, 2] **
+    x :-> v **
+    x :-> nxt **
+    pred_list_ge(minVal, nxt, vals1)
+  }
+}
+```
 
 [^1]: Note that name mangling would likely need to be used in a robust implementation of this preprocessing step, but here has been omitted and more readable names have been given.
