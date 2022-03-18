@@ -10,8 +10,8 @@
 | [Network session example](#network-session) | :clock9: Ongoing research |
 | [Sortedness property](#sortedness-property) | :clock9: Ongoing research |
 | [List summation](#list-sum) | :clock9: Ongoing research |
-| [Red-black tree](#red-black-tree) | :clock9: Ongoing research |
 | [N-queens](#n-queens) | :clock9: Ongoing research |
+| [Red-black tree](#red-black-tree) | :clock9: Ongoing research |
 | [Tower of Hanoi solver](#hanoi) | :clock9: Ongoing research |
 
 # Example ideas for program repair
@@ -51,8 +51,10 @@ void calcListSum(loc x, loc y)
 }
 ```
 
-## <a id="red-black-tree"> </a> Red-black tree
-
 ## <a id="n-queens"> </a> N-queens problem
+
+This is a classic example of backtracking. Can Suslik synthesize a backtracking algorithm? Also, would it be worth it to have some kind of general-purpose backtracking abstraction, to use for solving backtracking problems?
+
+## <a id="red-black-tree"> </a> Red-black tree
 
 ## <a id="hanoi"> </a> Tower of Hanoi solver
