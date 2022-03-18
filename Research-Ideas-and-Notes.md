@@ -123,7 +123,7 @@ This can be translated to
       write y a2 >>= \() ->
       write x b2
 
-It is worth noting that this does not, in its current form, track the separation logic aspect (pre-/post-conditions, etc). It is possible that it could be extended to keep track of this. This could be useful so that we can avoid duplicating work (if the new data structure has some constraint which we know is already solved, we don't need to try to maintain the constraint again).
+It is worth noting that this does not, in its current form, track the separation logic aspect (pre-/post-conditions, etc). It is possible that it could be extended to keep track of this. This could be useful so that we can avoid duplicating work (if the new data structure has some constraint which we know is already solved due to some pre-/post-condition in some relevant part of the code, we don't need to try to maintain the constraint again).
 
 ## Some rewrite rules
 
