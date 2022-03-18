@@ -101,7 +101,7 @@ This does not cover the case where the predicate closes over a variable, however
 Consider
 
 ```
-void ensureGreaterThan(int minVal, loc x)
+void ensureAtLeast(int minVal, loc x)
   { list(x, vals1) }
   { pred_list((λv. v >= minVal), x, vals2) }
 {
@@ -127,7 +127,7 @@ predicate pred_list_ge(int minVal, loc x, set vals)
   }
 }
 
-void ensureGreaterThan(int minVal, loc x)
+void ensureAtLeast(int minVal, loc x)
   { list(x, vals1) }
   { pred_list_ge(minVal, x, vals2) }
 {
