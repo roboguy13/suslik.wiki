@@ -84,7 +84,7 @@ The approach often taken for fusion is to use a system of rewrite rules. This ca
 
 Then, rewrite rules can be expressed in terms of this monadic representation. This is similar to the approach taken in [the paper by Mark Grebe, Andy Gill and me (David) on rewriting a shallow DSL](https://dl.acm.org/doi/10.1145/3136040.3136048) (in particular, see the last rewrite rule at the end of page 5).
 
-## A simple monadic representation of Suslik code
+## A simple monadic representation of Suslik code <a name="monadic-suslik"> </a>
 
 Consider the example
 
@@ -117,4 +117,52 @@ This can be translated to
 
 ## Some rewrite rules
 
-To prepare to fuse, we need to get applications of a pair of conversion functions to be "close together."
+To prepare to fuse, we need to get applications of a pair of conversion functions to be "close together." Also, note that without any fusion specific to the data structures involved, we can eliminate any `to_A(upgrade_A(x))` and simply replace it with `x` (see the previously mentioned commuting triangles).
+
+Generally, we will want to move `to_A` outwards and move `upgrade_A` inwards, such as with these rewrite rules:
+
+      if c then to_A(x) else to_A(y)
+        ==>
+      to_A (if c then x else y)
+
+      upgrade_A (if c then x else y)
+        ==>
+      if c then upgrade_A(x) else upgrade_A(y)
+
+The interaction between `(>>=)` and these two conversion functions is also significantly important. We can take the approach described in the [previously mentioned paper by Mark, Andy and me (David)]((https://dl.acm.org/doi/10.1145/3136040.3136048)), and use these rewrite rules:
+
+      fmap upgrade_A x >>= k
+        ==>
+      x >>= (k . upgrade_A)
+
+      x >>= (fmap to_A . k)
+        ==>
+      fmap to_A x >>= k
+
+To give a toy, but concrete, example of these transformations being applied consider the pseudo-Suslik code fragment (note that `upgrade_A` and `to_A` are pure functions, and therefore cannot be directly implemented in Suslik in the exact form given here)
+
+```
+*y = upgrade_A(x);
+*z = to_A(y);
+...
+```
+
+This translates to the following monadic expression (using the [above monadic representation](#monadic-suslik)), where `k` represents the translation of the code in the `...`:
+
+```
+fmap upgrade_A (read x) >>= (\y ->
+write z (to_A y) >>= \_ ->
+k)
+```
+
+The rewrite rules can be applied to this as follows:
+
+```
+fmap upgrade_A (read x) >>= (\y -> write z (to_A y) >> k)
+
+  ==>   { Bind rule for upgrade_A }
+read x >>= (\y -> write z (to_A (upgrade_A y)) >> k)
+
+  ==>   { "to_A . upgrade_A = id" }
+read x >>= (\y -> write z y >> k)
+```
