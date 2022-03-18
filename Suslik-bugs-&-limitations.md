@@ -1,6 +1,18 @@
-# Limitation: Sorted data structures require hard-coded bounds (?)
+| Symbol | Meaning |
+| --- | --- |
+| :book: | Ongoing research |
+| :clock9: | Ongoing implementation |
+| :heavy_check_mark: | Implemented |
+| :large_blue_diamond: | Working as intended |
 
-# Limitation: No higher-order predicates (maybe this is a good limitation?)
+| Name | Kind | Status |
+| --- | --- | --- |
+| [Sorted data structures require hard-coded bounds](#sorted) | Limitation | :book: Ongoing research |
+| [No higher-order predicates](#higher-order) | Limitation | :book: Ongoing research |
+
+# Limitation: Sorted data structures require hard-coded bounds (?) <a name="sorted"> </a>
+
+# Limitation: No higher-order predicates <a name="higher-order"> </a>
 
 It seems like there are use-cases for higher-order predicates (or, alternately, a way to quantify a predicate over a data structure in the logic language: "This property holds for all values in this data structure," etc), for example
 
