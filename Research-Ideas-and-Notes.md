@@ -139,7 +139,7 @@ Generally, we will want to move `to_A` outwards and move `upgrade_A` inwards, su
         ==>
       if c then upgrade_A(x) else upgrade_A(y)
 
-The interaction between `(>>=)` and these two conversion functions is also significantly important. We can take the approach described in the [previously mentioned paper by Mark, Andy and me (David)](https://dl.acm.org/doi/10.1145/3136040.3136048), and use these rewrite rules:
+The interaction between `(>>=)` and these two conversion functions is also significantly important. We can take the approach described in the [previously mentioned paper by Mark, Andy and me (David)](https://dl.acm.org/doi/10.1145/3136040.3136048) (see the end of page 5), and use these rewrite rules:
 
       fmap upgrade_A x >>= k
         ==>
