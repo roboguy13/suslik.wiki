@@ -112,6 +112,13 @@ predicate pred_list_ge(int minVal, loc x, set vals)
     pred_list_ge(minVal, nxt, vals1)
   }
 }
+
+void removeLessThan(int minVal, loc x)
+  { list(x, vals1) }
+  { pred_list_ge(minVal, x, vals2) }
+{
+  ...
+}
 ```
 
 [^1]: Note that name mangling would likely need to be used in a robust implementation of this preprocessing step, but here has been omitted and more readable names have been given.
