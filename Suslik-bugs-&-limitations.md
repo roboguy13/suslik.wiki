@@ -135,4 +135,32 @@ void removeLessThan(int minVal, loc x)
 }
 ```
 
+## Example usage
+
+In trying to implement the budget example from [this paper](https://arxiv.org/abs/1904.13049), we might want to have a specification like this where `dayUpdate` is a binary relation between `d` and `d1`:
+
+```
+predicate budget(loc x, relation dayUpdate, set dayVals, set weekVals)
+| x == 0 => { dayVals =i {} /\ weekVals =i {} ; emp }
+| not (x == 0) =>
+    { dayVals =i {d1} ++ dayVals1 /\ weekVals =i {w1} ++ weekVals1
+        /\ w1 == 7*d1 /\ dayUpdate(d, d1)
+        /\ w == 7*d
+        ;
+       [x, 2] **
+       x :-> p ** (x+1) :-> nxt **
+       [p, 2] **
+       p :-> d ** (p+1) :-> w **
+       Budget7(nxt, cola, dayVals1, weekVals1)
+    }
+}
+
+void adjustForCOLA(loc x, int cola)
+  { budget(x, (λ(new_d, old_d). new_d == old_d), dayVals, weekVals) }
+  { budget(x, (λ(new_d, old_d). new_d == cola*old_d), dayVals1, weekVals1) }
+{ ?? }
+```
+
+The `relation` construct could be implemented similarly to the `pred` construct mentioned above.
+
 [^1]: Note that name mangling would likely need to be used in a robust implementation of this preprocessing step, but here has been omitted and more readable names have been given.
