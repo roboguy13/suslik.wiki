@@ -1,7 +1,7 @@
 | Symbol | Meaning |
 | --- | --- |
 | :clock9: | Ongoing research |
-| :white_check_mark: | Implemented |
+| :heavy_check_mark:| Implemented |
 | :x: | Do not implement |
 
 | Section | Status |
