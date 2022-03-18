@@ -80,8 +80,10 @@ void f'(loc x)
 
 This may not be the most efficient way, however. Among the possible reasons:
 
-1. Perhaps the `to_A_M` call is never needed and `f` also works with the original `A` structure
-2. Maybe part of the updates performed by `upgrade_B_M` are already performed by `f`. Also, maybe this is the case in one branch of an `if`, but not the other branch.
+1. Perhaps the `to_A_M` call is never needed and `f` also works with the original `A` structure.
+2. Maybe only *some* of the transformation performed by the `to_A_M` call is needed by `f`.
+3. Maybe part of the updates performed by `upgrade_B_M` are already performed by `f`. Also, maybe this is the case in one branch of an `if`, but not the other branch.
+4. Maybe *all* of the appropriate updates are performed by `f` and `upgrade_B_M` is not needed at all.
 
 (Where the `*_M` versions of the functions mutate the value at the memory location that their argument points to. These impure procedures are for demonstration purposes, here.)
 
