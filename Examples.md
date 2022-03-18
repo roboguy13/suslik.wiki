@@ -1,3 +1,9 @@
+| Symbol | Meaning |
+| --- | --- |
+| :clock9: | Ongoing research |
+| :heavy_check_mark:| Implemented |
+| :x: | Do not implement |
+
 # Example ideas for program repair
 
 ## Sortedness property <a id="sortedness-property"> </a>
