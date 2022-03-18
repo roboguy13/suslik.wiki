@@ -25,3 +25,28 @@ From [this paper](https://www.cs.sfu.ca/~yuepeng/pubs/pldi21.pdf). A new, redund
 Convert to and from a sorted data structure (for example, a sorted list or a binary search tree) to an unsorted data structure (for example, a stack). Assume sortedness. The program should break when using the unsorted data structure. Next, find a way to patch the program automatically.
 
 <i>**Note**</i>: [[This potential limitation|Suslik-bugs-and-limitations#sorted]] is relevant here.
+
+## <a id="list-sum"> </a> List summation
+
+Folds, such as a summation of a list, seem difficult to express in Suslik currently. These could be of major importance when considering fusion and deforestation, as examples where these techniques are useful often involve folds (and unfolds).
+
+Consider this example, which currently fails to synthesize:
+
+```
+predicate ListSum(loc x, int sum, set vals)
+{
+| x == 0 => { sum == 0 ; emp }
+| not (x == 0) => { vals =i {v} + vals1 && sum == v+acc ; [x,2] ** x :-> v ** (x+1) :-> nxt ** ListSum(nxt, acc, vals1) }
+}
+
+void calcListSum(loc x, loc y)
+  { x :-> p ** y :-> 0 ** list(p, vals) }
+  { x :-> q ** y :-> acc ** ListSum(z, sum, vals) }
+{
+  ??
+}
+```
+
+## <a id="n-queens"> </a> N-queens problem
+
+## <a id="hanoi"> </a> Tower of Hanoi solver
