@@ -6,13 +6,13 @@
 
 | Name | Status |
 | --- | --- |
-| [Budget example](#budget) | :clock9: Ongoing research |
-| [Network session example](#network-session) | :clock9: Ongoing research |
-| [Sortedness property](#sortedness-property) | :clock9: Ongoing research |
-| [List summation](#list-sum) | :clock9: Ongoing research |
-| [N-queens](#n-queens) | :clock9: Ongoing research |
-| [Red-black tree](#red-black-tree) | :clock9: Ongoing research |
-| [Tower of Hanoi solver](#hanoi) | :clock9: Ongoing research |
+| [Budget example](#budget) | :clock9: Ongoing implementation |
+| [Network session example](#network-session) | :clock9: Ongoing implementation |
+| [Sortedness property](#sortedness-property) | :clock9: Ongoing implementation |
+| [List summation](#list-sum) | :clock9: Ongoing implementation |
+| [N-queens](#n-queens) | :clock9: Ongoing implementation |
+| [Red-black tree](#red-black-tree) | :clock9: Ongoing implementation |
+| [Tower of Hanoi solver](#hanoi) | :clock9: Ongoing implementation |
 
 # Example ideas for program repair
 
