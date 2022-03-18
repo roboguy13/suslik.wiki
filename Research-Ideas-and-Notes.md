@@ -1,12 +1,12 @@
 | Symbol | Meaning |
 | --- | --- |
-| :clock9: | Ongoing research |
+| :book: | Ongoing research |
 | :heavy_check_mark:| Implemented |
 | :x: | Do not implement |
 
 | Section | Status |
 | --- | --- |
-| [Develop approach for fusion in Suslik repair](#prepare-fusion) | :clock9: Ongoing research |
+| [Develop approach for fusion in Suslik repair](#prepare-fusion) | :book: Ongoing research |
 
 
 
