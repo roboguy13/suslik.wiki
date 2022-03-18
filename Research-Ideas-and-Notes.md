@@ -183,4 +183,4 @@ The SuSLik code fragment corresponding to the result of these rewrites is
     *z = y;
     ...
 
-Observe that the calls to the data structure translation functions have been eliminated.
+Observe that the calls to the data structure conversion functions have been eliminated.
