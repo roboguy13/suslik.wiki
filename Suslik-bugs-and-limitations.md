@@ -151,7 +151,7 @@ predicate budget(loc x, relation dayUpdate, set dayVals, set weekVals)
        x :-> p ** (x+1) :-> nxt **
        [p, 2] **
        p :-> d ** (p+1) :-> w **
-       budget(nxt, cola, dayVals1, weekVals1)
+       budget(nxt, dayUpdate, dayVals1, weekVals1)
     }
 }
 
