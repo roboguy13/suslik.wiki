@@ -117,7 +117,7 @@ This can be translated to
         |
         v
 
-    swapM' x y =
+    swapM x y =
       read x >>= \a2 ->
       read y >>= \b2 ->
       write y a2 >>= \() ->
