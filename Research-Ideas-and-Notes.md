@@ -154,7 +154,7 @@ In addition to the previously mentioned paper, also see [this paper](https://lin
 To give a toy, but concrete, example of these transformations being applied consider the pseudo-Suslik code fragment (note that `upgrade_A` and `to_A` are pure functions, and therefore cannot be directly implemented in Suslik in the exact form given here)
 
 ```
-*y = upgrade_A(x);
+let y = upgrade_A(x);
 *z = to_A(y);
 ...
 ```
