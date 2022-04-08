@@ -30,7 +30,7 @@
 | `cyclic-benchmarks` | :clock9: |
 | `dllist` | :clock9: |
 | `entail` | :large_blue_diamond: |
-| `flatten` | :large_blue_diamond: |
+| `flatten` | :clock9: |
 | `ints` | :large_blue_diamond: |
 | `llist` | :large_blue_diamond: |
 | `tree-flatten` | :clock9: |
