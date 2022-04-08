@@ -8,7 +8,9 @@
 | Name | Kind | Status |
 | --- | --- | --- |
 | [Sorted data structures require hard-coded bounds](#sorted) | Limitation | :book: Ongoing research |
-| [No higher-order predicates](#higher-order) | Limitation | :book: Ongoing research |
+| [No higher-order predicates](#higher-order) | Limitation | :heavy_check_mark: :eight_spoked_asterisk: |
+
+:eight_spoked_asterisk: Partially implemented with some limitations (no nested predicate abstractions, cannot use inductive predicates as predicate abstractions, cannot use predicate abstractions in inductive definitions)
 
 #  <a name="sorted"> </a> Limitation: Sorted data structures require hard-coded bounds (?)
 
