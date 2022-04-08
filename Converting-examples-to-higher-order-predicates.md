@@ -2,13 +2,14 @@
 | --- | --- |
 | :clock9: | Ongoing implementation |
 | :heavy_check_mark:| Implemented |
+| :heavy_check_mark: :eight_spoked_asterisk: | Partially implemented |
 | :large_blue_diamond: | Not applicable |
 
 # In the `src/test/resources/synthesis` directory:
 
 | Name | Status |
 | --- | --- |
-| `abduct` | :clock9: |
+| `abduct` | :heavy_check_mark: :eight_spoked_asterisk:  |
 | `account` | :large_blue_diamond:|
 | `all-benchmarks/avl` | :clock9: |
 | `all-benchmarks/bst` | :clock9: |
