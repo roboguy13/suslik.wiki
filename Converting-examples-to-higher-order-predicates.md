@@ -13,7 +13,7 @@
 | `account` | :large_blue_diamond:|
 | `all-benchmarks/avl` | :clock9: |
 | `all-benchmarks/bst` | :clock9: |
-| `all-benchmarks/dll` | :clock9: |
+| `all-benchmarks/dll` | :heavy_check_mark: |
 | `all-benchmarks/ints` | :large_blue_diamond: |
 | `all-benchmarks/multi-list` | :clock9: |
 | `all-benchmarks/packed` | :clock9: |
