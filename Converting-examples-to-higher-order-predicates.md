@@ -18,7 +18,7 @@
 | `all-benchmarks/ints` | :large_blue_diamond: |
 | `all-benchmarks/multi-list` | :clock9: |
 | `all-benchmarks/packed` | :clock9: |
-| `all-benchmarks/rbt` | :clock9: |
+| `all-benchmarks/rbt` | :question: |
 | `all-benchmarks/rose-tree` | :clock9: |
 | `all-benchmarks/sll` | :clock9: |
 | `all-benchmarks/srtl` | :clock9: |
