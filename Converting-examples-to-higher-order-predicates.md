@@ -17,9 +17,9 @@
 | `all-benchmarks/dll` | :heavy_check_mark: |
 | `all-benchmarks/ints` | :large_blue_diamond: |
 | `all-benchmarks/multi-list` | :clock9: |
-| `all-benchmarks/packed` | :clock9: |
+| `all-benchmarks/packed` | :question: |
 | `all-benchmarks/rbt` | :question: |
-| `all-benchmarks/rose-tree` | :clock9: |
+| `all-benchmarks/rose-tree` | :question: |
 | `all-benchmarks/sll` | :clock9: |
 | `all-benchmarks/srtl` | :clock9: |
 | `all-benchmarks/tree` | :clock9: |
