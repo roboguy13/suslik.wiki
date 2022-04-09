@@ -4,6 +4,7 @@
 | :heavy_check_mark:| Implemented |
 | :heavy_check_mark: :eight_spoked_asterisk: | Partially implemented |
 | :large_blue_diamond: | Not applicable |
+| :question: | Should higher-order predicates be used here? |
 
 # In the `src/test/resources/synthesis` directory:
 
@@ -11,8 +12,8 @@
 | --- | --- |
 | `abduct` | :heavy_check_mark: :eight_spoked_asterisk:  |
 | `account` | :large_blue_diamond:|
-| `all-benchmarks/avl` | :clock9: |
-| `all-benchmarks/bst` | :clock9: |
+| `all-benchmarks/avl` | :question: |
+| `all-benchmarks/bst` | :question: |
 | `all-benchmarks/dll` | :heavy_check_mark: |
 | `all-benchmarks/ints` | :large_blue_diamond: |
 | `all-benchmarks/multi-list` | :clock9: |
