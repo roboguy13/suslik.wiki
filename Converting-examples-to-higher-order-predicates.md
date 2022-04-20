@@ -20,7 +20,7 @@
 | `all-benchmarks/packed` | :question: |
 | `all-benchmarks/rbt` | :question: |
 | `all-benchmarks/rose-tree` | :question: |
-| `all-benchmarks/sll` | :clock9: |
+| `all-benchmarks/sll` | :heavy_check_mark: :eight_spoked_asterisk:  |
 | `all-benchmarks/srtl` | :clock9: |
 | `all-benchmarks/tree` | :clock9: |
 | `cardio` | :clock9: |
