@@ -36,7 +36,6 @@
 | `flatten` | :question: |
 | `ints` | :large_blue_diamond: |
 | `llist` | :x: |
-| `tree-flatten` | :clock9: |
 | `overloaded-ops` | :large_blue_diamond: |
 | `packed-tree` | :clock9: |
 | `paper-benchmarks` | :clock9: |
