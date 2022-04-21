@@ -30,7 +30,7 @@
 | `certification/*` | :clock9: |
 | `copy-len` | :large_blue_diamond: |
 | `copy` | :large_blue_diamond: |
-| `cyclic-benchmarks` | :clock9: |
+| `cyclic-benchmarks/*` | :clock9: |
 | `dllist` | :heavy_check_mark: :eight_spoked_asterisk: |
 | `entail` | :large_blue_diamond: |
 | `flatten` | :question: |
