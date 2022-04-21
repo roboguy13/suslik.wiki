@@ -22,7 +22,7 @@
 | `all-benchmarks/rose-tree` | :question: |
 | `all-benchmarks/sll` | :heavy_check_mark: :eight_spoked_asterisk:  |
 | `all-benchmarks/srtl` | :clock9: |
-| `all-benchmarks/tree` | :clock9: |
+| `all-benchmarks/tree` | :heavy_check_mark: :eight_spoked_asterisk: |
 | `cardio` | :clock9: |
 | `certification-benchmarks-advanced` | :clock9: |
 | `certification-benchmarks` | :clock9: |
