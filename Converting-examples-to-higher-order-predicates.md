@@ -25,9 +25,9 @@
 | `all-benchmarks/srtl` | :x: |
 | `all-benchmarks/tree` | :heavy_check_mark: :eight_spoked_asterisk: |
 | `cardio` | :clock9: |
-| `certification-benchmarks-advanced` | :clock9: |
-| `certification-benchmarks` | :clock9: |
-| `certification` | :clock9: |
+| `certification-benchmarks-advanced/*` | :clock9: |
+| `certification-benchmarks/*` | :clock9: |
+| `certification/*` | :clock9: |
 | `copy-len` | :large_blue_diamond: |
 | `copy` | :large_blue_diamond: |
 | `cyclic-benchmarks` | :clock9: |
