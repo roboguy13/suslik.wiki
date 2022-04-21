@@ -24,7 +24,7 @@
 | `all-benchmarks/sll` | :heavy_check_mark: :eight_spoked_asterisk:  |
 | `all-benchmarks/srtl` | :x: |
 | `all-benchmarks/tree` | :heavy_check_mark: :eight_spoked_asterisk: |
-| `cardio` | :clock9: |
+| `cardio` | :question: |
 | `certification-benchmarks-advanced/*` | :clock9: |
 | `certification-benchmarks/*` | :clock9: |
 | `certification/*` | :clock9: |
