@@ -5,6 +5,7 @@
 | :heavy_check_mark: :eight_spoked_asterisk: | Partially implemented |
 | :large_blue_diamond: | Not applicable |
 | :question: | Should higher-order predicates be used here? |
+| :x: | Not working due to a likely bug |
 
 # In the `src/test/resources/synthesis` directory:
 
@@ -34,7 +35,7 @@
 | `entail` | :large_blue_diamond: |
 | `flatten` | :question: |
 | `ints` | :large_blue_diamond: |
-| `llist` | :clock9: |
+| `llist` | :x: |
 | `tree-flatten` | :clock9: |
 | `overloaded-ops` | :large_blue_diamond: |
 | `packed-tree` | :clock9: |
