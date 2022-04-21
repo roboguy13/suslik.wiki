@@ -32,7 +32,7 @@
 | `cyclic-benchmarks` | :clock9: |
 | `dllist` | :heavy_check_mark: :eight_spoked_asterisk: |
 | `entail` | :large_blue_diamond: |
-| `flatten` | :clock9: |
+| `flatten` | :question: |
 | `ints` | :large_blue_diamond: |
 | `llist` | :clock9: |
 | `tree-flatten` | :clock9: |
