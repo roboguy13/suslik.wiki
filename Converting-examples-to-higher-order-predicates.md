@@ -38,7 +38,7 @@
 | `llist` | :x: |
 | `overloaded-ops` | :large_blue_diamond: |
 | `packed-tree` | :clock9: |
-| `paper-benchmarks` | :clock9: |
+| `paper-benchmarks/*` | :clock9: |
 | `paper-examples` | :clock9: |
 | `proofs` | :large_blue_diamond: |
 | `regression` | :large_blue_diamond: |
