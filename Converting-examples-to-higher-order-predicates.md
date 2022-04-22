@@ -62,7 +62,10 @@ predicate lseg(loc x, loc y, set s) {
 
 predicate lseg2(loc x, set s) {
 |  x == 0        => { s =i {} ; emp }
-|  not (x == 0)  => { s =i {v} ++ s1 ; [x, 3] ** x :-> v ** (x + 1) :-> v + 1 ** (x + 2) :-> nxt ** lseg2(nxt, s1) }
+|  not (x == 0)  => {
+     s =i {v} ++ s1
+       ;
+     [x, 3] ** x :-> v ** (x + 1) :-> v + 1 ** (x + 2) :-> nxt ** lseg2(nxt, s1) }
 }
 ```
 
@@ -86,7 +89,10 @@ generalized to
 ```
 predicate g_list(loc x, loc z, set s, pred pz, pred sp) {
 | x == 0 => { s =i {} ; emp }
-| not (x == 0) => { pz(x, z, y) && s =i {v} ++ s1 ; sp(x, z) ** x :-> v ** (x + 1) :-> w ** g_list(w, y, s1, pz, sp) }
+| not (x == 0) => {
+    pz(x, z, y) && s =i {v} ++ s1
+      ;
+     sp(x, z) ** x :-> v ** (x + 1) :-> w ** g_list(w, y, s1, pz, sp) }
 }
 
 synonym dll(loc x, loc z, set s) {
@@ -104,14 +110,18 @@ synonym sll(loc x, set s) {
 ```
 predicate tree(loc x, set s) {
 |  x == 0        => {s == {} ; emp}
-|  not (x == 0)  => {s == {v} ++ s1 ++ s2 ;
-                     [x, 3] ** x :-> v ** (x + 1) :-> l ** (x + 2) :-> r ** tree(l, s1) ** tree(r, s2)}
+|  not (x == 0)  => {
+     s == {v} ++ s1 ++ s2
+       ;
+     [x, 3] ** x :-> v ** (x + 1) :-> l ** (x + 2) :-> r ** tree(l, s1) ** tree(r, s2)}
 }
 
 predicate treeN(loc x, int n) {
 |  x == 0        => { n == 0 ; emp }
-|  not (x == 0)  => { n == 1 + n1 + n2  /\  0 <= n1  /\  0 <= n2 ;
-                      [x, 3] ** x :-> v ** (x + 1) :-> l ** (x + 2) :-> r ** treeN(l, n1) ** treeN(r, n2)}
+|  not (x == 0)  => {
+     n == 1 + n1 + n2  /\  0 <= n1  /\  0 <= n2
+       ;
+     [x, 3] ** x :-> v ** (x + 1) :-> l ** (x + 2) :-> r ** treeN(l, n1) ** treeN(r, n2)}
 }
 ```
 
@@ -120,16 +130,23 @@ generalized to
 ```
 predicate g_tree(loc x, any s, pred emptyP, pred nodeP) {
 |  x == 0        => {emptyP(s) ; emp}
-|  not (x == 0)  => {nodeP(s, v, s1, s2) ;
-                     [x, 3] ** x :-> v ** (x + 1) :-> l ** (x + 2) :-> r ** g_tree(l, s1, emptyP, nodeP) ** g_tree(r, s2, emptyP, nodeP)}
+|  not (x == 0)  => {
+     nodeP(s, v, s1, s2)
+       ;
+     [x, 3] ** x :-> v ** (x + 1) :-> l ** (x + 2) :-> r **
+     g_tree(l, s1, emptyP, nodeP) ** g_tree(r, s2, emptyP, nodeP)}
 }
 
 synonym tree(loc x, set s) {
-  g_tree(x, s, pred(currS) => currS == {}, pred(currS, v, s1, s2) => currS == {v} ++ s1 ++ s2)
+  g_tree(x, s,
+    pred(currS) => currS == {},
+    pred(currS, v, s1, s2) => currS == {v} ++ s1 ++ s2)
 }
 
 synonym treeN(loc x, int n) {
-  g_tree(x, n, pred(currN) => currN == 0, pred(currN, v, n1, n2) => currN == 1 + n1 + n2 /\ 0 <= n1 /\ 0 <= n2)
+  g_tree(x, n,
+    pred(currN) => currN == 0,
+    pred(currN, v, n1, n2) => currN == 1 + n1 + n2 /\ 0 <= n1 /\ 0 <= n2)
 }
 ```
 
