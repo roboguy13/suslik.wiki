@@ -133,6 +133,37 @@ synonym treeN(loc x, int n) {
 }
 ```
 
+## [`sll` and `ulist`](https://github.com/roboguy13/suslik/blob/master/src/test/resources/synthesis/all-benchmarks/sll/predicates.def)
+
+```
+predicate sll(loc x, set s) {
+|  x == 0        => { s == {} ; emp }
+|  not (x == 0)  => { s == {v} ++ s1 ; [x, 2] ** x :-> v ** (x + 1) :-> nxt ** sll(nxt, s1) }
+}
+
+predicate ulist(loc x, set s) {
+|  x == 0        => { s == {} ; emp }
+|  not (x == 0)  => { s == {v} ++ s1 /\ not (v in s1); [x, 2] ** x :-> v ** (x + 1) :-> nxt ** ulist(nxt, s1) }
+}
+```
+
+generalizes to
+
+```
+predicate g_sll(loc x, set s, pred accNil, pred accCons, pred p) {
+|  x == 0        => { accNil(x, s) ; emp }
+|  not (x == 0)  => { accCons(v, s, s1) /\ p(v, s1) ; [x, 2] ** x :-> v ** (x + 1) :-> nxt ** g_sll(nxt, s1, accNil, accCons, p) }
+}
+
+synonym sll(loc x, set s) {
+  g_sll(x, s, pred(currX, currS) => currS == {}, pred(v, currS, s1) => currS == {v} ++ s1, pred(v, nextS) => true)
+}
+
+synonym ulist(loc x, set s) {
+  g_sll(x, s, pred(ignore1, currS) => currS == {}, pred(v, currS, s1) => currS == {v} ++ s1, pred(v, nextS) => not (v in nextS))
+}
+```
+
 ## [`sll` and `srtl`](https://github.com/roboguy13/suslik/blob/master/src/test/resources/synthesis/all-benchmarks/srtl/common.def)
 
 The example [here](https://github.com/roboguy13/suslik/blob/5359f60b767161936fd41d6868eaaacc02e78440/src/test/resources/synthesis/all-benchmarks/srtl/insertion-sort.syn) is not currently working.
