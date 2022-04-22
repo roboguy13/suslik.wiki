@@ -50,24 +50,7 @@
 
 # Representative examples
 
-## [Indexing into payload](https://github.com/roboguy13/suslik/blob/master/src/test/resources/synthesis/paper-examples/predicates.def)
 
-Unclear how to implement a generalization of this currently:
-
-```
-predicate lseg(loc x, loc y, set s) {
-|  x == y        => { s =i {} ; emp }
-|  not (x == y)  => { s =i {v} ++ s1 ; [x, 2] ** x :-> v ** (x + 1) :-> nxt ** lseg(nxt, y, s1) }
-}
-
-predicate lseg2(loc x, set s) {
-|  x == 0        => { s =i {} ; emp }
-|  not (x == 0)  => {
-     s =i {v} ++ s1
-       ;
-     [x, 3] ** x :-> v ** (x + 1) :-> v + 1 ** (x + 2) :-> nxt ** lseg2(nxt, s1) }
-}
-```
 
 ## [`sll` and `dll`](https://github.com/roboguy13/suslik/blob/master/src/test/resources/synthesis/all-benchmarks/dll/definitions.def)
 
@@ -186,5 +169,24 @@ synonym sll(loc x, interval s, int len) {
 
 synonym srtl(loc x, interval s, int len) {
   g_sll(x, s, len, pred(currS, v) => lower currS == v)
+}
+```
+
+## [Indexing into payload](https://github.com/roboguy13/suslik/blob/master/src/test/resources/synthesis/paper-examples/predicates.def)
+
+Unclear how to implement a generalization of this currently:
+
+```
+predicate lseg(loc x, loc y, set s) {
+|  x == y        => { s =i {} ; emp }
+|  not (x == y)  => { s =i {v} ++ s1 ; [x, 2] ** x :-> v ** (x + 1) :-> nxt ** lseg(nxt, y, s1) }
+}
+
+predicate lseg2(loc x, set s) {
+|  x == 0        => { s =i {} ; emp }
+|  not (x == 0)  => {
+     s =i {v} ++ s1
+       ;
+     [x, 3] ** x :-> v ** (x + 1) :-> v + 1 ** (x + 2) :-> nxt ** lseg2(nxt, s1) }
 }
 ```
