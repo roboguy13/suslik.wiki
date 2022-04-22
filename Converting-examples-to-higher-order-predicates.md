@@ -75,7 +75,7 @@ predicate g_list(loc x, loc z, set s, pred pz, pred sp) {
 | not (x == 0) => {
     pz(x, z, y) && s =i {v} ++ s1
       ;
-     sp(x, z) ** x :-> v ** (x + 1) :-> w ** g_list(w, y, s1, pz, sp) }
+    sp(x, z) ** x :-> v ** (x + 1) :-> w ** g_list(w, y, s1, pz, sp) }
 }
 
 synonym dll(loc x, loc z, set s) {
