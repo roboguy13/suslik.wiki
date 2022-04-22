@@ -167,6 +167,8 @@ synonym ulist(loc x, set s) {
 }
 ```
 
+TODO: Try to use this generalization to also implement `sll_bounded` and `len_interval`.
+
 ## [`sll` and `srtl`](https://github.com/roboguy13/suslik/blob/master/src/test/resources/synthesis/all-benchmarks/srtl/common.def)
 
 The example [here](https://github.com/roboguy13/suslik/blob/5359f60b767161936fd41d6868eaaacc02e78440/src/test/resources/synthesis/all-benchmarks/srtl/insertion-sort.syn) is not currently working.
