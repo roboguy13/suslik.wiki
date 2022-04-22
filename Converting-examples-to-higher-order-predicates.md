@@ -164,13 +164,15 @@ predicate g_sll(loc x, set s, pred accNil, pred accCons, pred p) {
 synonym sll(loc x, set s) {
   g_sll(x, s,
     pred(currX, currS) => currS == {},
-    pred(v, currS, s1) => currS == {v} ++ s1, pred(v, nextS) => true)
+    pred(v, currS, s1) => currS == {v} ++ s1,
+    pred(v, nextS) => true)
 }
 
 synonym ulist(loc x, set s) {
   g_sll(x, s,
     pred(ignore1, currS) => currS == {},
-    pred(v, currS, s1) => currS == {v} ++ s1, pred(v, nextS) => not (v in nextS))
+    pred(v, currS, s1) => currS == {v} ++ s1,
+    pred(v, nextS) => not (v in nextS))
 }
 ```
 
