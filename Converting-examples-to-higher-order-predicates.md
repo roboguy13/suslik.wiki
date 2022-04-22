@@ -172,7 +172,7 @@ synonym srtl(loc x, interval s, int len) {
 }
 ```
 
-## [Indexing into payload](https://github.com/roboguy13/suslik/blob/master/src/test/resources/synthesis/paper-examples/predicates.def)
+## ["Optional" argument used in recursive application](https://github.com/roboguy13/suslik/blob/master/src/test/resources/synthesis/paper-examples/predicates.def)
 
 Unclear how to implement a generalization of this currently:
 
