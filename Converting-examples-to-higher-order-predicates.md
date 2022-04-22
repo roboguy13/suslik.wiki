@@ -143,7 +143,10 @@ predicate sll(loc x, set s) {
 
 predicate ulist(loc x, set s) {
 |  x == 0        => { s == {} ; emp }
-|  not (x == 0)  => { s == {v} ++ s1 /\ not (v in s1); [x, 2] ** x :-> v ** (x + 1) :-> nxt ** ulist(nxt, s1) }
+|  not (x == 0)  => {
+     s == {v} ++ s1 /\ not (v in s1)
+       ;
+     [x, 2] ** x :-> v ** (x + 1) :-> nxt ** ulist(nxt, s1) }
 }
 ```
 
