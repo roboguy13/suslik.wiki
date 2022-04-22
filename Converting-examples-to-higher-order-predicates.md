@@ -46,3 +46,89 @@
 | `smallfoot` | :large_blue_diamond: |
 | `syntax` | :large_blue_diamond: |
 | `tree` | :clock9: |
+
+
+# Representative examples
+
+## Indexing into payload
+
+Unclear how to implement a generalization of this currently:
+
+```
+predicate lseg(loc x, loc y, set s) {
+|  x == y        => { s =i {} ; emp }
+|  not (x == y)  => { s =i {v} ++ s1 ; [x, 2] ** x :-> v ** (x + 1) :-> nxt ** lseg(nxt, y, s1) }
+}
+
+predicate lseg2(loc x, set s) {
+|  x == 0        => { s =i {} ; emp }
+|  not (x == 0)  => { s =i {v} ++ s1 ; [x, 3] ** x :-> v ** (x + 1) :-> v + 1 ** (x + 2) :-> nxt ** lseg2(nxt, s1) }
+}
+```
+
+## `sll` and `dll`
+
+```
+predicate dll(loc x, loc z, set s) {
+|  x == 0 => { s =i {} ; emp }
+|  not (x == 0) =>
+   { s =i {v} ++ s1 ; [x, 3] ** x :-> v ** (x + 1) :-> w ** (x + 2) :-> z ** dll(w, x, s1) }
+}
+
+predicate sll(loc x, set s) {
+|  x == 0        => { s =i {} ; emp }
+|  not (x == 0)  => { s =i {v} ++ s1 ; [x, 2] ** x :-> v ** (x + 1) :-> nxt ** sll(nxt, s1) }
+}
+```
+
+generalized to
+
+```
+predicate g_list(loc x, loc z, set s, pred pz, pred sp) {
+| x == 0 => { s =i {} ; emp }
+| not (x == 0) => { pz(x, z, y) && s =i {v} ++ s1 ; sp(x, z) ** x :-> v ** (x + 1) :-> w ** g_list(w, y, s1, pz, sp) }
+}
+
+synonym dll(loc x, loc z, set s) {
+  g_list(x, z, s, pred(x0, z, y) => y == x0, pred(p, q) => [p, 3] ** (p+2) :-> q)
+}
+
+synonym sll(loc x, set s) {
+  g_list(x, 0, s, pred(x0, z, y) => z == y, pred(r, t) => [r, 2])
+}
+```
+
+
+## `tree` and `treeN`
+
+```
+predicate tree(loc x, set s) {
+|  x == 0        => {s == {} ; emp}
+|  not (x == 0)  => {s == {v} ++ s1 ++ s2 ;
+                     [x, 3] ** x :-> v ** (x + 1) :-> l ** (x + 2) :-> r ** tree(l, s1) ** tree(r, s2)}
+}
+
+predicate treeN(loc x, int n) {
+|  x == 0        => { n == 0 ; emp }
+|  not (x == 0)  => { n == 1 + n1 + n2  /\  0 <= n1  /\  0 <= n2 ;
+                      [x, 3] ** x :-> v ** (x + 1) :-> l ** (x + 2) :-> r ** treeN(l, n1) ** treeN(r, n2)}
+}
+```
+
+generalized to
+
+```
+predicate g_tree(loc x, any s, pred emptyP, pred nodeP) {
+|  x == 0        => {emptyP(s) ; emp}
+|  not (x == 0)  => {nodeP(s, v, s1, s2) ;
+                     [x, 3] ** x :-> v ** (x + 1) :-> l ** (x + 2) :-> r ** g_tree(l, s1, emptyP, nodeP) ** g_tree(r, s2, emptyP, nodeP)}
+}
+
+synonym tree(loc x, set s) {
+  g_tree(x, s, pred(currS) => currS == {}, pred(currS, v, s1, s2) => currS == {v} ++ s1 ++ s2)
+}
+
+synonym treeN(loc x, int n) {
+  g_tree(x, n, pred(currN) => currN == 0, pred(currN, v, n1, n2) => currN == 1 + n1 + n2 /\ 0 <= n1 /\ 0 <= n2)
+}
+```
