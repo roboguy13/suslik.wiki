@@ -132,3 +132,42 @@ synonym treeN(loc x, int n) {
   g_tree(x, n, pred(currN) => currN == 0, pred(currN, v, n1, n2) => currN == 1 + n1 + n2 /\ 0 <= n1 /\ 0 <= n2)
 }
 ```
+
+## [`sll` and `srtl`](https://github.com/roboguy13/suslik/blob/master/src/test/resources/synthesis/all-benchmarks/srtl/common.def)
+
+The example [here](https://github.com/roboguy13/suslik/blob/5359f60b767161936fd41d6868eaaacc02e78440/src/test/resources/synthesis/all-benchmarks/srtl/insertion-sort.syn) is not currently working.
+
+```
+predicate sll(loc x, interval s, int len) {
+|  x == 0        => { len == 0 && s == [] ; emp }
+|  not (x == 0)  => { len == len1 + 1  &&  len1 >= 0 &&
+                      s == [v] + s1 ;
+                      [x, 2] ** x :-> v ** (x + 1) :-> nxt ** sll(nxt, s1, len1) }
+}
+
+predicate srtl(loc x, interval s, int len) {
+|  x == 0        => { len == 0 && s == [] ; emp }
+|  not (x == 0)  => { len == len1 + 1  &&  len1 >= 0 &&
+                      s == [v] + s1 && lower s == v ;
+                      [x, 2] ** x :-> v ** (x + 1) :-> nxt ** srtl(nxt, s1, len1) }
+}
+```
+
+should generalize to
+
+```
+predicate g_sll(loc x, interval s, int len, pred p) {
+|  x == 0        => { len == 0 && s == [] ; emp }
+|  not (x == 0)  => { len == len1 + 1  &&  len1 >= 0 &&
+                      s == [v] + s1 && p(s, v) ;
+                      [x, 2] ** x :-> v ** (x + 1) :-> nxt ** g_sll(nxt, s1, len1, p) }
+}
+
+synonym sll(loc x, interval s, int len) {
+  g_sll(x, s, len, pred(ignore1, ignore2) => true)
+}
+
+synonym srtl(loc x, interval s, int len) {
+  g_sll(x, s, len, pred(currS, v) => lower currS == v)
+}
+```
