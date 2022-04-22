@@ -50,7 +50,7 @@
 
 # Representative examples
 
-## Indexing into payload
+## [Indexing into payload](https://github.com/roboguy13/suslik/blob/master/src/test/resources/synthesis/paper-examples/predicates.def)
 
 Unclear how to implement a generalization of this currently:
 
@@ -66,7 +66,7 @@ predicate lseg2(loc x, set s) {
 }
 ```
 
-## `sll` and `dll`
+## [`sll` and `dll`](https://github.com/roboguy13/suslik/blob/master/src/test/resources/synthesis/all-benchmarks/dll/definitions.def)
 
 ```
 predicate dll(loc x, loc z, set s) {
@@ -99,7 +99,7 @@ synonym sll(loc x, set s) {
 ```
 
 
-## `tree` and `treeN`
+## [`tree` and `treeN`](https://github.com/roboguy13/suslik/tree/master/src/test/resources/synthesis/all-benchmarks/tree)
 
 ```
 predicate tree(loc x, set s) {
