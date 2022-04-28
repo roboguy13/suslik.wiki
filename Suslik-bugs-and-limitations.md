@@ -16,7 +16,7 @@
 
 See [these lines](https://github.com/roboguy13/suslik/blob/86d9fda6e40e502501589862efefaace913d28ec/examples/predicates.def#L17-L18) from the definition of a sorted list inductive predicate
 
-# <a name="higher-order"> </a> Limitation: No higher-order predicates
+# <a name="higher-order"> </a> ~~Limitation:~~ No higher-order predicates
 
 It seems like there are use-cases for higher-order predicates (or, alternately, a way to quantify a predicate over a data structure in the logic language: "This property holds for all values in this data structure," etc), for example
 
