@@ -4,7 +4,7 @@ What is the relationship between staging (such as in Frank Pfenning’s work and
 
 See Pfenning's work on staging, for instance. Pfenning gives a sort of survey talk about this [here](https://www.youtube.com/watch?v=jCu6H2n32TI).
 
-Should we try to ensure the internal syntactic transformations we're adding to SuSLik are type-safe (particularly with regard to capture-avoidance and being well-scoped), similar to how GHC Core (an intermediate language for the Haskell compiler GHC) is type checked during the compilation process? Maybe a modal type system could help here.
+Should we try to ensure the internal syntactic transformations we're adding to SuSLik are type-safe (particularly with regard to capture-avoidance and being well-scoped), similar to how GHC Core (an intermediate language used by the Haskell compiler GHC) is type checked during the compilation process? Maybe a modal type system could help here.
 
 # "Complexity annotations"
 
