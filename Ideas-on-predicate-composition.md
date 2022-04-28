@@ -28,8 +28,8 @@ This example code:
 
     synonym foldMap(loc x, set s, int acc, int z, pred mapFn, pred foldFn) {
       join( constrained_list(x, s, mapFn(_, ?mapResult))
-            , fold(x, s, acc, z, foldFn(_, ?mapResult, _))
-            )
+          , fold(x, s, acc, z, foldFn(_, ?mapResult, _))
+          )
     }
 
     predicate constrained_list(loc x, set s, pred p) {
