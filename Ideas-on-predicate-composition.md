@@ -34,7 +34,10 @@ This example code:
 
     predicate constrained_list(loc x, set s, pred p) {
     |  x == null        => { s =i {} ; emp }
-    |  not (x == null)  => { s =i {v} ++ s1 && p(v, r) ; [x, 2] ** x :-> r ** (x + 1) :-> nxt ** constrained_list(nxt, s1, p) }
+    |  not (x == null)  => {
+        s =i {v} ++ s1 && p(v, r)
+          ;
+        [x, 2] ** x :-> r ** (x + 1) :-> nxt ** constrained_list(nxt, s1, p) }
     }
 
     predicate fold(loc x, set s, int acc, int z, pred p) {
