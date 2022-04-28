@@ -60,7 +60,7 @@ could get translated into
       }
     }
 
-<sup>(TODO: There seems to be a subtlety regarding the various `s =i {v} ++ s1` constraints in the example above. All three of them coincide in this example, but how should this be handled in general? If a constraint isn't used, because its only use was eliminated due to the other predicate taking priority, as could be the case above, should this be the deciding factor?)</sup>
+<sup>(**TODO**: There seems to be a subtlety regarding the various `s =i {v} ++ s1` constraints in the example above. All three of them coincide in this example, but how should this be handled in general? If a constraint isn't used, because its only use was eliminated due to the other predicate taking priority, as could be the case above, should this be the deciding factor?)</sup>
 
 This seems to be equivalent to [the `foldMap` that is currently working](https://github.com/roboguy13/suslik/blob/a7ed7f5351f4af471ebf8180504195c0195d433f/examples/functional-specs/predicates.def#L28-L35), except that the results of the map are being stored rather than keeping the original list. In both cases, though, "acc" should have the fold-mapped result.
 
