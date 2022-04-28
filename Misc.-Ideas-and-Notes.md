@@ -36,6 +36,6 @@ Can non-regular datatypes, such as [finger trees](http://www.staff.city.ac.uk/~r
 
 Consider constraint solving with [propagators](https://dspace.mit.edu/handle/1721.1/44215) (also see [these slides](https://qfpl.io/share/talks/propagators/slides.pdf) and [this Haskell package](https://github.com/i-am-tom/holmes)) that are enriched with pre/post conditions as a "preprocessing step" before SuSLik tries to use its solver. Is this possible?
 
-For example, consider solving `3*y == 2*x` for `y` given the “precondition” that `exists z, x == 3*z`.
+For example, consider solving `3*y == 2*x` for `y` given the “precondition” that `exists z, x == 3*z`. In this case, we can safely divide `x` by `3` and be guaranteed that the result will be an integer.
 
 Maybe this can be used to extend SuSLik’s pure solving capabilities
