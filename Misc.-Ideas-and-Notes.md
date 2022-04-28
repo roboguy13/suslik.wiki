@@ -2,7 +2,7 @@
 
 What is the relationship between staging (such as in Frank Pfenning’s work and [Ningning Xie’s work](https://dl.acm.org/doi/abs/10.1145/3498723)) and the SuSLik syntactic transformations, if any? Could this prior work be useful for guiding us in how to implement and specify/verify these transformations?
 
-See Pfenning's work on staging, for instance. Pfenning gives a sort of survey talk about this [here](https://www.youtube.com/watch?v=jCu6H2n32TI).
+See Pfenning's modal logic-based work on staging, for instance. Pfenning gives a sort of survey talk about this [here](https://www.youtube.com/watch?v=jCu6H2n32TI).
 
 Should we try to ensure the internal syntactic transformations we're adding to SuSLik are type-safe (particularly with regard to capture-avoidance and being well-scoped), similar to how GHC Core (an intermediate language used by the Haskell compiler GHC) is type checked during the compilation process? Maybe a modal type system could help here.
 
