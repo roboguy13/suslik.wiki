@@ -1,0 +1,29 @@
+# Syntactic transformations
+
+What is the relationship between staging (such as in Frank Pfenning’s work and Ningning Xie’s work) and the SuSLik syntactic transformation, if any? Could this prior work be useful for guiding us in how to implement and specify/verify these transformations?
+
+# "Complexity annotations"
+
+Would it be helpful/possible to have “complexity annotations” for SuSLik to restrict the search space to only programs which have a certain asymptotic complexity (or faster)? See, for instance, ReSyn for one approach to how these annotations might be specified ([here](https://cseweb.ucsd.edu/~npolikarpova/publications/pldi19.pdf) and [here](https://cseweb.ucsd.edu/~npolikarpova/publications/icfp20-lrt.pdf))
+
+# Rust backend
+
+Rust backend for SuSLik
+
+How does synthetic separation logic interact with Rust’s type system and borrow checker?
+
+Could we, in effect, write “functional” specifications for Rust code that could then get automatically synthesized?
+
+# A different, possibly useful, perspective on mathematical relations
+
+Since we are looking at a sort of “relational” perspective on SuSLik, would modal logic apply here? Modal logic essentially describes certain kinds of properties of "relational structures" (sets with relations on them).
+
+# Ensuring that transformations are well-scoped and well-staged
+
+Again, this is a potential place where modal logic could be used (see Pfenning's work on staging, for instance).
+
+Should we try to ensure the internal syntactic transformations I’m adding to SuSLik are type-safe (particularly with regard to scoping and capture-avoidance), similar to how GHC Core (an intermediate language for the Haskell compiler GHC) is type checked during the compilation process? Maybe a modal type system could help here.
+
+# Non-regular datatypes
+
+Can non-regular datatypes, such as [`FunList`](https://twanvl.nl/blog/haskell/non-regular1)s and [finger trees](http://www.staff.city.ac.uk/~ross/papers/FingerTree.html), be expressed in SuSLik?
