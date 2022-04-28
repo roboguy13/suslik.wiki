@@ -26,4 +26,4 @@ Should we try to ensure the internal syntactic transformations I’m adding to S
 
 # Non-regular datatypes
 
-Can non-regular datatypes, such as [`FunList`](https://twanvl.nl/blog/haskell/non-regular1)s and [finger trees](http://www.staff.city.ac.uk/~ross/papers/FingerTree.html), be expressed in SuSLik?
+Can non-regular datatypes, such as [finger trees](http://www.staff.city.ac.uk/~ross/papers/FingerTree.html) and [`FunList`](https://twanvl.nl/blog/haskell/non-regular1)s, be expressed in SuSLik?
