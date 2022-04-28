@@ -20,7 +20,7 @@ Since we are looking at a sort of “relational” perspective on SuSLik, would 
 
 # Ensuring that transformations are well-scoped and well-staged
 
-Again, this is a potential place where modal logic could be used (see Pfenning's work on staging, for instance).
+Again, this is a potential place where modal logic could be used (see Pfenning's work on staging, for instance. Pfenning gives a sort of survey talk about this [here](https://www.youtube.com/watch?v=jCu6H2n32TI)).
 
 Should we try to ensure the internal syntactic transformations I’m adding to SuSLik are type-safe (particularly with regard to scoping and capture-avoidance), similar to how GHC Core (an intermediate language for the Haskell compiler GHC) is type checked during the compilation process? Maybe a modal type system could help here.
 
