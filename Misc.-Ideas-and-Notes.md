@@ -22,7 +22,7 @@ Maybe we can use such a system to implement a concrete, relatively practical exa
 
 # A different, possibly useful, perspective on mathematical relations
 
-Again, this is a potential place where modal logic could be used. Since we are looking at a sort of “relational” perspective on SuSLik, would modal logic apply here? Modal logic essentially enables a certain kind of reasoning about "relational structures" (a relational structure is any set with relations defined on it). *TODO: Find a brief reference to put here outlining the basics of modal logic and its connection to relational structures to illustrate this*
+Again, this is a potential place where modal logic could be used. Since we are looking at a sort of “relational” perspective on SuSLik, would modal logic be useful here? Modal logic essentially enables a certain kind of reasoning about "relational structures" (a relational structure is any set with relations defined on it). *TODO: Find a brief reference to put here outlining the basics of modal logic and its connection to relational structures to illustrate this*
 
 # Connection to database theory?
 
