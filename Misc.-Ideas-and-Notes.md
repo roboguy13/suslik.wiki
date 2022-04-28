@@ -20,7 +20,7 @@ Could we, in effect, write “functional” specifications for Rust code that co
 
 # A different, possibly useful, perspective on mathematical relations
 
-Again, this is a potential place where modal logic could be used. Since we are looking at a sort of “relational” perspective on SuSLik, would modal logic apply here? Modal logic essentially describes certain kinds of properties of "relational structures" (sets with relations on them).
+Again, this is a potential place where modal logic could be used. Since we are looking at a sort of “relational” perspective on SuSLik, would modal logic apply here? Modal logic essentially describes certain kinds of properties of "relational structures" (sets with relations on them). *TODO: Find a brief reference to put here for the basics of modal logic and Kripke semantics here to illustrate this*
 
 # Non-regular datatypes
 
