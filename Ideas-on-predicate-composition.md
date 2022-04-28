@@ -16,7 +16,7 @@ To give a smaller example to just illustrate what these forms mean and what the 
       example(y, c, d, q(_, ?freshVar))
     }
 
-would translate to
+this would translate to
 
     predicate s_example_generated(loc x, int a, int b, pred p) {
     | true => { p(a, freshVar) ; [x, 2] ** x :-> a ** (x+1) :-> b }
