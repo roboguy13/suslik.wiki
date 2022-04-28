@@ -31,3 +31,11 @@ Along the lines of the above mention of modal logic, is there a connection betwe
 # Non-regular datatypes
 
 Can non-regular datatypes, such as [finger trees](http://www.staff.city.ac.uk/~ross/papers/FingerTree.html) and [`FunList`](https://twanvl.nl/blog/haskell/non-regular1)s, be expressed in SuSLik?
+
+# Enriching SuSLik's constraint solving for the pure parts
+
+Consider constraint solving with [propagators](https://dspace.mit.edu/handle/1721.1/44215) (also see [these slides](https://qfpl.io/share/talks/propagators/slides.pdf) and [this Haskell package](https://github.com/i-am-tom/holmes)) that are enriched with pre/post conditions as a "preprocessing step" before SuSLik tries to use its solver. Is this possible?
+
+For example, consider solving `3*y == 2*x` for `y` given the “precondition” that `exists z, x == 3*z`.
+
+Maybe this can be used to extend SuSLik’s pure solving capabilities
