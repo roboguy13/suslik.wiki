@@ -24,6 +24,10 @@ Maybe we can use such a system to implement a concrete, relatively practical exa
 
 Again, this is a potential place where modal logic could be used. Since we are looking at a sort of “relational” perspective on SuSLik, would modal logic apply here? Modal logic essentially describes certain kinds of properties of "relational structures" (sets with relations on them). *TODO: Find a brief reference to put here outlining the basics of modal logic and Kripke semantics to illustrate this*
 
+# Connection to database theory?
+
+Along the lines of the above mention of modal logic, is there a connection between the proposed SuSLik `join` operation (and related constructs) and database theory and relational algebra?
+
 # Non-regular datatypes
 
 Can non-regular datatypes, such as [finger trees](http://www.staff.city.ac.uk/~ross/papers/FingerTree.html) and [`FunList`](https://twanvl.nl/blog/haskell/non-regular1)s, be expressed in SuSLik?
