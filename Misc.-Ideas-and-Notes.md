@@ -39,3 +39,7 @@ Consider constraint solving with [propagators](https://dspace.mit.edu/handle/172
 For example, consider solving `3*y == 2*x` for `y` given the “precondition” that `exists z, x == 3*z`. In this case, we can safely divide `x` by `3` and be guaranteed that the result will be an integer.
 
 Maybe this can be used to extend SuSLik’s pure solving capabilities
+
+# “Pure inductive predicates”
+
+Similar to inductive predicates, but they have no spatial part. This could potentially be used to enable a simple, but possibly useful composition mechanism.
