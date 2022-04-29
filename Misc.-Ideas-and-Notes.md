@@ -42,6 +42,8 @@ Maybe this can be used to extend SuSLik’s pure solving capabilities
 
 # “Pure inductive predicates”
 
+Composability of predicates appears to be somewhat of an issue. To help with this, we could consider adding "pure inductive predicates" to SuSLik.
+
 Similar to inductive predicates, but they have no spatial part. This could potentially be used to enable a simple, but possibly useful composition mechanism.
 
 These could be implemented using a syntactic transformation. When used as a (standard) inductive predicate, it would generate a standard inductive predicate without a spatial part. When it is used in a composition, composes the pure parts.
@@ -49,3 +51,5 @@ These could be implemented using a syntactic transformation. When used as a (sta
 This way, we can have multiple predicates (in this case, "pure inductive predicates") which conceptually apply to the same memory location without violating the rules of separating conjunction. This is accomplished by the above mentioned syntactic transformation combining two "pure inductive predicates" into a single one.
 
 Also, there could be a mechanism for "adding" a spatial part to a pure predicate, allowing separation of these two things which could be useful.
+
+Another form this could take: We could automatically generate "pure inductive predicates" for any existing predicate by just "forgetting" the spatial part. This might help reduce code duplication when working with pure inductive predicates.
