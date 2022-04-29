@@ -43,7 +43,7 @@ This example code:
     predicate fold(loc x, set s, int acc, int z, pred p) {
     |  x == null => { acc == z; emp }
     |  not (x == null) => {
-        p(acc, v, acc1) && s =i {v} ++ s1
+        s =i {v} ++ s1 && p(acc, v, acc1)
           ;
         [x, 2] ** x :-> v ** (x + 1) :-> nxt ** fold(nxt, s1, acc1, z, p) }
     }
