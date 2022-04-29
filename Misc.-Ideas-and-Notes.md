@@ -43,3 +43,5 @@ Maybe this can be used to extend SuSLik’s pure solving capabilities
 # “Pure inductive predicates”
 
 Similar to inductive predicates, but they have no spatial part. This could potentially be used to enable a simple, but possibly useful composition mechanism.
+
+These could be implemented using a syntactic transformation. When used as a (standard) inductive predicate, it would generate a standard inductive predicate without a spatial part. When it is used in a composition, composes the pure parts.
