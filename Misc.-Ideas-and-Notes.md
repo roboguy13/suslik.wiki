@@ -1,3 +1,9 @@
+# Further generalize `fold`?
+
+It seems like folds are only between data structures of “known” layout. Can this be generalized, maybe using the predicate lambdas?
+
+Can we more easily specify certain kinds of conversions between data structures using such a fold?
+
 # Syntactic transformations
 
 What is the relationship between staging (such as in Frank Pfenning’s work and [Ningning Xie’s work](https://dl.acm.org/doi/abs/10.1145/3498723)) and the SuSLik syntactic transformations, if any? Could this prior work be useful for guiding us in how to implement and specify/verify these transformations?
