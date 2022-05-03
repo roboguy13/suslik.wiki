@@ -10,6 +10,7 @@
 | `filter_gt_9` | :clock9: |
 | `filter` | :clock9: |
 | `concat` | :clock9: |
+| `concatMap` | :clock9: |
 | `replicate` | :clock9: |
 | `zip` | :clock9: |
 | `iterateN` | :clock9: |
@@ -35,6 +36,10 @@ than just the condition "<= 9".
 
 Join two layers of a nested list. For example, to use a non-SuSLik notation, the list `[[1,2,3], [4,5,6]]`
 becomes `[1,2,3,4,5,6]`
+
+## `concatMap`
+
+A `map` followed by a `concat`. Try to implement by hand and then try to implement by re-using `concat` and `map`.
 
 ## `replicate`
 
