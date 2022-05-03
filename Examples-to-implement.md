@@ -14,7 +14,6 @@
 | `replicate` | :clock9: |
 | `zip` | :clock9: |
 | `unzip` | :clock9: |
-| `unzip` | :clock9: |
 | `iterateN` | :clock9: |
 | `foldBinTree` | :clock9: |
 | `foldRoseTree` | :clock9: |
