@@ -13,6 +13,7 @@
 | `concatMap` | :clock9: |
 | `replicate` | :clock9: |
 | `zip` | :clock9: |
+| `unzip` | :clock9: |
 | `iterateN` | :clock9: |
 | `foldBinTree` | :clock9: |
 | `foldRoseTree` | :clock9: |
@@ -48,6 +49,10 @@ Create a list with the given `int` repeated `n` times (for a given `n`).
 ## `zip`
 
 Given two lists, produce a list of pairs where the first item of each pair is from the first list and the second item is the corresponding item from the second list.
+
+## `unzip`
+
+Given a list of pairs, produce two lists: one containing all the first items in the pairs and another one containing all the second items.
 
 ## `iterateN`
 
