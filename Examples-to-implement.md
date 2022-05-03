@@ -14,6 +14,7 @@
 | `replicate` | :clock9: |
 | `zip` | :clock9: |
 | `unzip` | :clock9: |
+| `pairwiseSum` | :clock9: |
 | `iterateN` | :clock9: |
 | `foldBinTree` | :clock9: |
 | `foldRoseTree` | :clock9: |
@@ -53,6 +54,10 @@ Given two lists, produce a list of pairs where the first item of each pair is fr
 ## `unzip`
 
 Given a list of pairs, produce two lists: one containing all the first items in the pairs and another one containing all the second items.
+
+## `pairwiseSum`
+
+Given two lists, produce a list where the first item of each pair is added to the second item. Try to do this by re-using `map` and `zip`.
 
 ## `iterateN`
 
