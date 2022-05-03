@@ -69,8 +69,8 @@ This is a special case of an unfold.
 
 ## `foldBinTree`
 
-Like fold, but for [binary trees](https://github.com/roboguy13/suslik/blob/3e5d971299c9111cfdf81aff9819f0a64177cdb4/examples/predicates.def#L16-L19).
+Like [fold](https://github.com/roboguy13/suslik/blob/3e5d971299c9111cfdf81aff9819f0a64177cdb4/examples/functional-specs/predicates.def#L23-L29), but for [binary trees](https://github.com/roboguy13/suslik/blob/3e5d971299c9111cfdf81aff9819f0a64177cdb4/examples/predicates.def#L16-L19).
 
 ## `foldRoseTree`
 
-Like fold, but for [rose trees](https://github.com/roboguy13/suslik/tree/3e5d971299c9111cfdf81aff9819f0a64177cdb4/src/test/resources/synthesis/all-benchmarks/rose-tree).
+Like [fold](https://github.com/roboguy13/suslik/blob/3e5d971299c9111cfdf81aff9819f0a64177cdb4/examples/functional-specs/predicates.def#L23-L29), but for [rose trees](https://github.com/roboguy13/suslik/tree/3e5d971299c9111cfdf81aff9819f0a64177cdb4/src/test/resources/synthesis/all-benchmarks/rose-tree).
