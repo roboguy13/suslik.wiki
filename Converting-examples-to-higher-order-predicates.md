@@ -45,7 +45,7 @@
 | `sets` | :large_blue_diamond: |
 | `smallfoot` | :large_blue_diamond: |
 | `syntax` | :large_blue_diamond: |
-| `tree` | :clock9: |
+| `tree` | :heavy_check_mark: :eight_spoked_asterisk: |
 
 
 # Representative examples
