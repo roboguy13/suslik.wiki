@@ -52,7 +52,7 @@ predicate subseq_of(loc xs, set subsetS, set s) {
       ;
     x :-> v **
     (x+1) :-> nxt **
-    subset_of(nxt, subsetS1, s - {v})
+    subseq_of(nxt, subsetS1, s - {v})
   }
 }
 ```
