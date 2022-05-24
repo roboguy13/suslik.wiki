@@ -1,3 +1,7 @@
+# Pure & spatial synthesis
+
+To allow for synthesis from richer specifications: Mutually recursively use pure synthesis to restrict spatial synthesis and visa-versa?
+
 # Further generalize `fold`?
 
 It seems like folds are only between data structures of “known” layout. Can this be generalized, maybe using the predicate lambdas?
