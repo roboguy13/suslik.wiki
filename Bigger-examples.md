@@ -23,7 +23,7 @@ void subseqs(loc x, loc y)
        append(map_set(pred(currS, newS) => newS =i {x} ++ currS
                      ,xs)
              ,xs)
-     ,singleton({})) }
+     ,singleton_list_of_lists({})) }
 ```
 
 This example, as written above, requires at least the following features which do not appear to currently exist in SuSLik:
