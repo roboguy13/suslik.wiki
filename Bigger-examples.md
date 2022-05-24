@@ -15,15 +15,16 @@ subseqs = foldr (\x xs -> map (x:) xs ++ xs) [[]]
 This could correspond to a SuSLik specification like this:
 
 ```
-{ sll(x, s) ** y :-> 0 }
-void subseqs(loc x, loc y)
-{ y :-> r **
+{ sll(xs0, s) ** y :-> 0 }
+void subseqs(loc xs0, loc y)
+{ sll(xs0, s) ** y :-> r **
    foldr(r, s
      ,pred(x, xs) =>
         append(map_set(pred(currS, newS) => newS =i {x} ++ currS
                       ,xs)
               ,xs)
-     ,singleton_list_of_lists({})) }
+     ,singleton_list_of_lists({})
+     ,xs0) }
 ```
 
 This example, as written above, requires at least the following features which do not appear to currently exist in SuSLik:
