@@ -50,6 +50,7 @@ predicate subseq_of(loc xs, set subsetS, set s) {
 | not (xs == null) => {
     subsetS =i {v} ++ subsetS1 && v in s
       ;
+    [x, 2] **
     x :-> v **
     (x+1) :-> nxt **
     subseq_of(nxt, subsetS1, s - {v})
