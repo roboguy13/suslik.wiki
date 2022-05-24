@@ -32,3 +32,27 @@ This example, as written above, requires at least the following features which d
 1. Composition of specification-level "functions" (which are given as inductive predicates)
 2. A `fold` which can produce a list.
 3. Nested `pred` abstractions
+
+A higher-level specification could be:
+
+```
+{ sll(xs0, s) ** y :-> 0 }
+void subseqs(loc xs0, loc y)
+{ sll(xs0, s) ** y :-> r **
+   map(r, pred(xs) => subseq_of(xs0, subsetS, s)) }
+```
+
+with the predicate
+
+```
+predicate subseq_of(loc xs, set subsetS, set s) {
+| xs == null => { subsetS =i {} ; emp }
+| not (xs == null) => {
+    subsetS =i {v} ++ subsetS1 && v in s
+      ;
+    x :-> v **
+    (x+1) :-> nxt **
+    subset_of(nxt, subsetS1, s - {v})
+  }
+}
+```
