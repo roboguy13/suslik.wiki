@@ -18,11 +18,11 @@ This could correspond to a SuSLik specification like this:
 { sll(x, s) ** y :-> 0 }
 void subseqs(loc x, loc y)
 { y :-> r **
-   fold(r, s,
-     pred(x, xs) =>
-       append(map_set(pred(currS, newS) => newS =i {x} ++ currS
-                     ,xs)
-             ,xs)
+   foldr(r, s
+     ,pred(x, xs) =>
+        append(map_set(pred(currS, newS) => newS =i {x} ++ currS
+                      ,xs)
+              ,xs)
      ,singleton_list_of_lists({})) }
 ```
 
