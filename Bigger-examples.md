@@ -30,3 +30,4 @@ This example, as written above, requires at least the following features which d
 
 1. Composition of specification-level "functions" (which are given as inductive predicates)
 2. A `fold` which can produce a list.
+3. Nested `pred` abstractions
