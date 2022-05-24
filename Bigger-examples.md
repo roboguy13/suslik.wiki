@@ -6,7 +6,7 @@ A list of possible examples:
 
 # `subseqs`
 
-This function gives all of the subsequences of the argument list. It can be specified like this in Haskell (see, for instance, *Algebra of Programming* by Bird and De Moor, Sec. 5.6):
+This function gives all of the subsequences of the argument list (see, for instance, *Algebra of Programming* by Bird and De Moor, Sec. 5.6). It can be specified like this in Haskell:
 
 ```
 subseqs = foldr (\x xs -> map (x:) xs ++ xs) [[]]
