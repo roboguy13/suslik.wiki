@@ -68,3 +68,14 @@ minfree xs = head ([0..] \\ xs)
 ```
 
 where `us \\ vs` is like a set difference operation, but for lists.
+
+Alternatively,
+
+```
+minfree xs =
+  if null ([0 .. b - 1] \\ us)
+  then head ([b ..] \\ vs)
+  else head ([0 ..] \\ us)
+  where (us, vs) = paritition (< b) xs
+```
+```
