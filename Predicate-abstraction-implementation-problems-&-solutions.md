@@ -43,4 +43,30 @@ Keep track of which `pred` abstraction instantiations we have already generated.
 | 4 | In `A$1`, use `B$0(x)` instead of `B(x, p)` | `[("A$0", "B(x, p)", "B$0"), ("B$0", "A(y, p)", "A$1")]` |
 | 5 | Halt | `[("A$0", "B(x, p)", "B$0"), ("B$0", "A(y, p)", "A$1")]` |
 
+The final result being
+
+```
+predicate A(loc x, pred p)
+{
+| ... => { p(x) ** B(x, p) ** ... }
+}
+
+predicate B(loc y, pred q)
+{
+| ... => { q(y) ** A(y, q) ** ... }
+}
+
+predicate A$0(loc x) {
+| ... => { [x, 2] ** B$0(x) ** ... }
+}
+
+predicate B$0(loc x) {
+| ... => { [x, 2] ** A$1(x) ** ... }
+}
+
+predicate A$1(loc x) {
+| ... => { [x, 2] ** B$0(x) ** ... }
+}
+```
+
 While this does some extra work (`A$0` could be used instead of generating `A$1`), it does not require comparison of expressions modulo α-equivalence. An implementation which generates less code by using comparison modulo α-equivalence could be implemented in the future.
