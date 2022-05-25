@@ -60,7 +60,7 @@ predicate subseq_of(loc xs, set subsetS, set s) {
 
 # `minfree`
 
-The smallest natural number not in a list of `int`s. In Haskell (from *Pearls of Functional Algorithm Design* by Bird, Ch. 1):
+The smallest natural number not in a list of natural numbers. In Haskell (from *Pearls of Functional Algorithm Design* by Bird, Ch. 1):
 
 ```
 minfree :: [Nat] -> Nat
