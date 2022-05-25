@@ -63,7 +63,7 @@ predicate subseq_of(loc xs, set subsetS, set s) {
 The smallest natural number not in a list of `int`s. In Haskell (from *Pearls of Functional Algorithm Design* by Bird, Ch. 1):
 
 ```
-minfree :: [Nat] -> [Nat]
+minfree :: [Nat] -> Nat
 minfree xs = head ([0..] \\ xs)
 ```
 
