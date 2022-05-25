@@ -42,3 +42,5 @@ Keep track of which `pred` abstraction instantiations we have already generated.
 | 3 | Begin generating `predicate A$1(loc x) { ... }` | `[("A$0", "B(x, p)", "B$0"), ("B$0", "A(y, p)", "A$1")]` |
 | 4 | In `A$1`, use `B$0(x)` instead of `B(x, p)` | `[("A$0", "B(x, p)", "B$0"), ("B$0", "A(y, p)", "A$1")]` |
 | 5 | Halt | `[("A$0", "B(x, p)", "B$0"), ("B$0", "A(y, p)", "A$1")]` |
+
+While this does some extra work (`A$0` could be used instead of generating `A$1`), it does not require comparison of expressions modulo α-equivalence. An implementation which generates less code by using comparison modulo α-equivalence could be implemented in the future.
