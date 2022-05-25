@@ -60,8 +60,8 @@ predicate A$0(loc x) {
 | ... => { [x, 2] ** B$0(x) ** ... }
 }
 
-predicate B$0(loc x) {
-| ... => { [x, 2] ** A$1(x) ** ... }
+predicate B$0(loc y) {
+| ... => { [y, 2] ** A$1(y) ** ... }
 }
 
 predicate A$1(loc x) {
