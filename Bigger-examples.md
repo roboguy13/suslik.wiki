@@ -6,7 +6,7 @@ A list of possible examples:
 
 # `subseqs`
 
-This function gives all of the subsequences of the argument list (see, for instance, *Algebra of Programming* by Bird and De Moor, Sec. 5.6). It can be specified like this in Haskell:
+This function gives all of the subsequences of the argument list (see, for instance, *Algebra of Programming* by Bird and De Moor, Sec. 5.6). It can be implemented like this in Haskell:
 
 ```
 subseqs = foldr (\x xs -> map (x:) xs ++ xs) [[]]
@@ -57,3 +57,14 @@ predicate subseq_of(loc xs, set subsetS, set s) {
   }
 }
 ```
+
+# `minfree`
+
+The smallest natural number not in a list of `int`s. In Haskell (from *Pearls of Functional Algorithm Design* by Bird, Ch. 1):
+
+```
+minfree :: [Nat] -> [Nat]
+minfree xs = head ([0..] \\ xs)
+```
+
+where `us \\ vs` is like a set difference operation, but for lists.
