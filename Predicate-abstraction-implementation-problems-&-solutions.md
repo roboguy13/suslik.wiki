@@ -33,7 +33,7 @@ Recursion can also be considered a special case of mutual recursion here.
 
 ## A possible solution
 
-Keep track of which `pred` abstraction instantiations we have already generated. This could be done using a list of triples with the format `(origin, original_call, generated_name)`, where the `generated_name` is the name of the predicate generated for `original_call`. Consider the previous example. Here's a table of steps annotated with the list of triples (which starts out empty): $test$
+Keep track of which `pred` abstraction instantiations we have already generated. This could be done using a list of triples with the format `(origin, original_call, generated_name)`, where the `generated_name` is the name of the predicate generated for `original_call`. Consider the previous example. Here's a table of steps annotated with the list of triples (which starts out empty):
 
 | Step # | Action | List of triples |
 | -- | -- | -- |
