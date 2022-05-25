@@ -70,3 +70,38 @@ predicate A$1(loc x) {
 ```
 
 While this does some extra work (`A$0` could be used instead of generating `A$1`), it does not require comparison of expressions modulo α-equivalence. An implementation which generates less code by using comparison modulo α-equivalence could be implemented in the future.
+
+### A ("abstraction non-regular") recursive example with one predicate
+
+```
+predicate C(loc x, pred p) {
+| ... => { p(x) ** C(x, pred(y) => y :-> 0 ** p(y)) }
+}
+
+{ C(z, pred(w) => [w, 2] }
+void free_C(loc z)
+{ emp }
+```
+
+Gives:
+
+| Step # | Action | List of triples |
+| -- | -- | -- |
+| 1 | Begin generating `C$0` | `[("C$0", "C(x, pred(y) => y :-> 0 ** p(y))", "C$1")]` |
+| 2 | Begin generating `C$1` | `[("C$0", "C(x, pred(y) => y :-> 0 ** p(y))", "C$1")]` |
+| 3 | In `C$1`, use `C$1` instead of `C(x, pred(y) => y :-> 0 ** p(y))` | `[("C$0", "C(x, pred(y) => y :-> 0 ** p(y))", "C$1")]` |
+| 4 | Halt | `[("C$0", "C(x, pred(y) => y :-> 0 ** p(y))", "C$1")]` |
+
+Generating:
+
+```
+predicate C$0(loc x) {
+| ... => { [w, 2] ** C$1(x) ** ... }
+}
+
+predicate C$1(loc x) {
+| ... => { x :-> 0 ** [w, 2] ** C$1(x) ** ... }
+}
+```
+
+Note that the "duplicated" heaplet `x :-> 0` only shows up once.
