@@ -37,11 +37,11 @@ Keep track of which `pred` abstraction instantiations we have already generated.
 
 | Step # | Action | List of triples |
 | -- | -- | -- |
-| 1 | Begin generating `predicate A$0(loc x) { ... }` | `[("A$0", "B(x, p)", "B$0")]` |
-| 2 | Begin generating `predicate B$0(loc x) { ... }` | `[("A$0", "B(x, p)", "B$0"), ("B$0", "A(y, p)", "A$1")]` |
-| 3 | Begin generating `predicate A$1(loc x) { ... }` | `[("A$0", "B(x, p)", "B$0"), ("B$0", "A(y, p)", "A$1")]` |
-| 4 | In `A$1`, use `B$0(x)` instead of `B(x, p)` | `[("A$0", "B(x, p)", "B$0"), ("B$0", "A(y, p)", "A$1")]` |
-| 5 | Halt | `[("A$0", "B(x, p)", "B$0"), ("B$0", "A(y, p)", "A$1")]` |
+| 1 | Begin generating `predicate A$0(loc x) { ... }` | `[("A", "B(x, p)", "B$0")]` |
+| 2 | Begin generating `predicate B$0(loc x) { ... }` | `[("A", "B(x, p)", "B$0"), ("B", "A(y, p)", "A$1")]` |
+| 3 | Begin generating `predicate A$1(loc x) { ... }` | `[("A", "B(x, p)", "B$0"), ("B", "A(y, p)", "A$1")]` |
+| 4 | In `A$1`, use `B$0(x)` instead of `B(x, p)` | `[("A", "B(x, p)", "B$0"), ("B", "A(y, p)", "A$1")]` |
+| 5 | Halt | `[("A", "B(x, p)", "B$0"), ("B", "A(y, p)", "A$1")]` |
 
 The final result being
 
@@ -87,10 +87,10 @@ Gives:
 
 | Step # | Action | List of triples |
 | -- | -- | -- |
-| 1 | Begin generating `C$0` | `[("C$0", "C(x, pred(y) => y :-> 0 ** p(y))", "C$1")]` |
-| 2 | Begin generating `C$1` | `[("C$0", "C(x, pred(y) => y :-> 0 ** p(y))", "C$1")]` |
-| 3 | In `C$1`, use `C$1` instead of `C(x, pred(y) => y :-> 0 ** p(y))` | `[("C$0", "C(x, pred(y) => y :-> 0 ** p(y))", "C$1")]` |
-| 4 | Halt | `[("C$0", "C(x, pred(y) => y :-> 0 ** p(y))", "C$1")]` |
+| 1 | Begin generating `C$0` | `[("C", "C(x, pred(y) => y :-> 0 ** p(y))", "C$1")]` |
+| 2 | Begin generating `C$1` | `[("C", "C(x, pred(y) => y :-> 0 ** p(y))", "C$1")]` |
+| 3 | In `C$1`, use `C$1` instead of `C(x, pred(y) => y :-> 0 ** p(y))` | `[("C", "C(x, pred(y) => y :-> 0 ** p(y))", "C$1")]` |
+| 4 | Halt | `[("C", "C(x, pred(y) => y :-> 0 ** p(y))", "C$1")]` |
 
 Generating:
 
