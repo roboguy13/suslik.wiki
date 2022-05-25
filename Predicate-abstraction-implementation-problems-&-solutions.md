@@ -33,4 +33,12 @@ Recursion can also be considered a special case of mutual recursion here.
 
 ## A possible solution
 
-...
+Keep track of which `pred` abstraction instantiations we have already generated. This could be done using a list of triples with the format `(origin, original_call, generated_name)`, where the `generated_name` is the name of the predicate generated for `original_call`. Consider the previous example. Here's a table of steps annotated with the list of triples (which starts out empty):
+
+| Step # | Action | List of triples |
+| -- | -- | -- |
+| 1 | Begin generating `predicate A$0(loc x) { ... }` | `[("A$0", "B(x, p)", "B$0")]` |
+| 2 | Begin generating `predicate B$0(loc x) { ... }` | `[("A$0", "B(x, p)", "B$0"), ("B$0", "A(y, p)", "A$1")]` |
+| 3 | Begin generating `predicate A$1(loc x) { ... }` | `[("A$0", "B(x, p)", "B$0"), ("B$0", "A(y, p)", "A$1")]` |
+| 4 | In `A$1`, use `B$0(x)` instead of `B(x, p)` | `[("A$0", "B(x, p)", "B$0"), ("B$0", "A(y, p)", "A$1")]` |
+| 5 | Halt | `[("A$0", "B(x, p)", "B$0"), ("B$0", "A(y, p)", "A$1")]` |
