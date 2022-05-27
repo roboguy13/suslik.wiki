@@ -68,3 +68,23 @@ minfree xs = head ([0..] \\ xs)
 ```
 
 where `us \\ vs` is like a set difference operation, but for lists.
+
+# `minHeightTree`
+
+Find a tree of minimum height with the given list of `int`s at the fringes: every leaf is an `int` from the list and every element in the list is at one leaf (from *Pearls of Functional Algorithm Design* by Bird, Ch. 1):
+
+Haskell version:
+
+```
+minHeightTree = minHeight . trees
+```
+
+SuSLik:
+
+```
+{ sll(x, s) ** y :-> 0 }
+void minHeightTree(loc x, loc y)
+{ y :-> t ** minHeight(t, trees(s)) }
+```
+
+`trees` gives a list of all trees obeying the above condition, but ignoring height.
