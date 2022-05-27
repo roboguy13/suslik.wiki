@@ -76,7 +76,7 @@ Find a tree of minimum height with the given list of `int`s at the fringes: ever
 Haskell version:
 
 ```
-minHeightTree = minHeight . trees
+minHeightTree = minBy height . trees
 ```
 
 SuSLik:
