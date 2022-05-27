@@ -28,6 +28,6 @@ predicate map(loc x, set preS, set postS, pred p) {
 }
 ```
 
-The purpose of the `function` construct is to specify the "out parameter" to make it much easier to accomplish the sort of composition mentioned [here](https://github.com/roboguy13/suslik/wiki/Ideas-on-predicate-composition) and get a function composition syntax that looks like the "pseudo-SuSLik" examples given [here](https://github.com/roboguy13/suslik/wiki/Bigger-examples/7cd43d3d84a5851fce451439e45878ced2d33954).
+The purpose of the `function` construct is to specify the "out parameter" to make it much easier to accomplish the sort of composition mentioned [here](https://github.com/roboguy13/suslik/wiki/Ideas-on-predicate-composition) and get a function composition syntax that looks like the "pseudo-SuSLik" examples given [here](https://github.com/roboguy13/suslik/wiki/Bigger-examples/7cd43d3d84a5851fce451439e45878ced2d33954). The transformation from [here](https://github.com/roboguy13/suslik/wiki/Ideas-on-predicate-composition) could be used to implement composition, but the `function` construct should make the interface exposed to the programmer much easier to use and read.
 
 <sup>[1]: (is this necessary? Should we just use `(result + 1) :-> map(preS1, postS1, p)` below, or does the `=` syntax give other benefits, like a kind of `let`-binding?)</sup>
