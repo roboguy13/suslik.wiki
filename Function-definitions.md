@@ -13,7 +13,7 @@ function map(set preS, set postS, pred p) {
 }
 ```
 
-<sup>Side-note: there is a bidirectional flow of information. Information from the `result` is used by the function, but the function also provides additional, new information about the `result`. Is this another manifestation of the relational nature of the functional-style SuSLik specifications?</sup>
+<sup>Side-note: There is a bidirectional flow of information here. Information from the `result` is used by the function, but the function also provides additional, new information about the `result`. Is this another manifestation of the relational nature of the functional-style SuSLik specifications?</sup>
 
 This could be transformed into
 
