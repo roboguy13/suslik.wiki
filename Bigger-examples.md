@@ -106,3 +106,11 @@ booleans n = [b : bs | b <- [True, False], bs <- booleans (n-1)]
 ```
 
 `nonseg` is implemented as a finite state machine.
+
+SuSLik:
+
+```
+{ sll(x, s) ** y :-> 0 }
+void nonsegs(loc x, loc y)
+{ y :-> r ** maximum(r, map(sum, nonsegs(x, s))) }
+```
