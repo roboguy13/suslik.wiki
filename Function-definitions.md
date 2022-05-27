@@ -9,6 +9,7 @@ function map(set preS, set postS, pred p) {
     preS =i {v} ++ preS1 && postS =i {r} ++ postS1 && p(v, r)
       ;
     [result, 2] ** result :-> r ** (result + 1) :-> nxt ** nxt = map(preS1, postS1, p)
+  }
 }
 ```
 
@@ -18,8 +19,12 @@ This could be transformed into
 
 ```
 predicate map(loc x, set preS, set postS, pred p) {
-|  x == null        => { preS =i {} && postS =i {} ; emp }
-|  not (x == null)  => { preS =i {v} ++ preS1 && postS =i {r} ++ postS1 && p(v, r) ; [x, 2] ** x :-> r ** (x + 1) :-> nxt ** map(nxt, preS1, postS1, p) }
+| x == null        => { preS =i {} && postS =i {} ; emp }
+| not (x == null)  => {
+    preS =i {v} ++ preS1 && postS =i {r} ++ postS1 && p(v, r)
+      ;
+    [x, 2] ** x :-> r ** (x + 1) :-> nxt ** map(nxt, preS1, postS1, p)
+  }
 }
 ```
 
