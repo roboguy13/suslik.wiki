@@ -84,7 +84,7 @@ SuSLik:
 ```
 { sll(x, s) ** y :-> 0 }
 void minHeightTree(loc x, loc y)
-{ y :-> t ** minHeight(t, trees(s)) }
+{ y :-> t ** minBy(t, height, trees(s)) }
 ```
 
 `trees` gives a list of all trees obeying the above condition, but ignoring height.
