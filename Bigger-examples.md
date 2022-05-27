@@ -71,7 +71,7 @@ where `us \\ vs` is like a set difference operation, but for lists.
 
 # `minHeightTree`
 
-Find a tree of minimum height with the given list of `int`s at the fringes: every leaf is an `int` from the list and every element in the list is at one leaf (from *Pearls of Functional Algorithm Design* by Bird, Ch. 1):
+Find a tree of minimum height with the given list of `int`s at the fringes: every leaf is an `int` from the list and every element in the list is at one leaf (from *Pearls of Functional Algorithm Design* by Bird, Ch. 7):
 
 Haskell version:
 
@@ -88,3 +88,21 @@ void minHeightTree(loc x, loc y)
 ```
 
 `trees` gives a list of all trees obeying the above condition, but ignoring height.
+
+# `maxNonSegSum`
+
+Maximum sum of all the *non*-segments of a list: a non-segment `ns` of a list `xs` is a list which consists of elements of `xs` that do not occur as a contiguous subsequence of `xs` (from *Pearls of Functional Algorithm Design* by Bird, Ch. 11):.
+
+Part of a Haskell specification:
+
+```
+maxNonSegSum = maximum . map sum . nonsegs
+nonsegs = extract . filter nonsegs . markings
+
+markings = [zip xs bs | bs <- booleans (length xs)]
+
+booleans 0 = [[]]
+booleans n = [b : bs | b <- [True, False], bs <- booleans (n-1)]
+```
+
+`nonseg` is implemented as a finite state machine.
