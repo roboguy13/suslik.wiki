@@ -3,7 +3,7 @@ Inspired in part by the difficulties [with composition of "specification functio
 Consider a new language construct for defining functions (in the sense of the "predicates-as-functions" functional style that we have been working with). Note that `result` is a new reserved word in the context of this construct, representing the "result" of the "function." Another new syntax is introduced to "access" the result of function application: a new heaplet form `x = f(y)`. <sup>[1]</sup>
 
 ```
-function map(set preS, set postS, pred p) {
+function map(set preS, set postS, pred p): loc {
 | result == null => { preS =i {} && postS =i {} ; emp }
 | not (result == null) => {
     preS =i {v} ++ preS1 && postS =i {r} ++ postS1 && p(v, r)
