@@ -49,3 +49,61 @@ void example(loc x)
 ```
 
 <sup>[1]: (is this necessary? Should we just use `(result + 1) :-> map(preS1, postS1, p)` below, or does the `=` syntax give other benefits, like a kind of `let`-binding?)</sup>
+
+
+# Composition example
+
+```
+function fold(loc x, set s, int z, pred p): int {
+|  x == null => { result == z ; emp }
+|  not (x == null) => {
+    s =i {v} ++ s1 && p(result, v, acc1)
+      ;
+    [x, 2] ** x :-> v ** (x + 1) :-> nxt ** fold(nxt, s1, acc1, z, p)
+  }
+}
+
+function map(set preS, set postS, pred p): loc {
+| result == null => { preS =i {} && postS =i {} ; emp }
+| not (result == null) => {
+    preS =i {v} ++ preS1 && postS =i {r} ++ postS1 && p(v, r)
+      ;
+    [result, 2] ** result :-> r ** (result + 1) :-> nxt ** nxt = map(preS1, postS1, p)
+  }
+}
+
+{ sll(x, preS) ** y :-> 0 }
+void composition_example(loc x, loc y)
+{ y :-> r
+   ** r = fold(x
+              ,map(preS, postS, pred(oldV, newV) => newV == 10*oldV)
+              ,postS
+              ,0
+              ,pred(updated, v, acc) => updated == v+acc) }
+```
+
+"Unifying" the pure parts of the corresponding branches of the two predicate functions and using the spatial part of the outermost function, we get:
+
+```
+predicate fold.map(int res, loc x, set preS, set postS, int z, pred fold.p, pred map.p) {
+| x == null => { preS =i {} && postS =i {} && result == z ; emp }
+| not (x == null) => {
+    preS =i {v} ++ preS1 && postS =i {r} ++ postS1
+    && map.p(v, r)
+    && fold.p(res, r, acc1)
+      ;
+    [x, 2] ** x :-> r ** (x + 1) :-> nxt ** fold.map(res, nxt, preS1, postS1, acc1, z, fold.p, map.p)
+  }
+}
+
+
+{ sll(x, preS) ** y :-> 0 }
+void composition_example(loc x, loc y)
+{ y :-> r
+   ** r = fold.map(x
+                  ,preS
+                  ,postS
+                  ,0
+                  ,pred(oldV, newV) => newV == 10*oldV)
+                  ,pred(updated, v, acc) => updated == v+acc) }
+```
