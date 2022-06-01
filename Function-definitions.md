@@ -100,10 +100,11 @@ predicate fold.map(int res, loc x, set preS, set postS, int z, pred fold.p, pred
 { sll(x, preS) ** y :-> 0 }
 void composition_example(loc x, loc y)
 { y :-> r
-   ** r = fold.map(x
-                  ,preS
-                  ,postS
-                  ,0
-                  ,pred(oldV, newV) => newV == 10*oldV)
-                  ,pred(updated, v, acc) => updated == v+acc) }
+   ** fold.map(r
+              ,x
+              ,preS
+              ,postS
+              ,0
+              ,pred(oldV, newV) => newV == 10*oldV)
+              ,pred(updated, v, acc) => updated == v+acc) }
 ```
