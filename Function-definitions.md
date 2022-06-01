@@ -105,6 +105,6 @@ void composition_example(loc x, loc y)
               ,preS
               ,postS
               ,0
-              ,pred(oldV, newV) => newV == 10*oldV)
-              ,pred(updated, v, acc) => updated == v+acc) }
+              ,pred(updated, v, acc) => updated == v+acc)
+              ,pred(oldV, newV) => newV == 10*oldV) }
 ```
