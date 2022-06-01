@@ -82,7 +82,7 @@ void composition_example(loc x, loc y)
               ,pred(updated, v, acc) => updated == v+acc) }
 ```
 
-"Unifying" the pure parts of the corresponding branches of the two predicate functions and using the spatial part of the outermost function, we get:
+"Unifying" the pure parts of the corresponding branches of the two predicate functions and "merging" the spatial parts of the two predicate functions (by trying to combine them and favoring the outermost function's spatial part when there is a conflict), we get:
 
 ```
 predicate fold.map(int res, loc x, set preS, set postS, int z, pred fold.p, pred map.p) {
