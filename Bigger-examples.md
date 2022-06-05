@@ -9,6 +9,7 @@ A list of possible examples:
 This function gives all of the subsequences of the argument list (see, for instance, *Algebra of Programming* by Bird and De Moor, Sec. 5.6). It can be implemented like this in Haskell:
 
 ```
+subseqs :: [a] -> [[a]]
 subseqs = foldr (\x xs -> map (x:) xs ++ xs) [[]]
 ```
 
