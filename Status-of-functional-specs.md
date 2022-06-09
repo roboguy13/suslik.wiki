@@ -19,7 +19,7 @@ In the directory `examples/functional-specs` as of [this commit](https://github.
 | `map-sum.syn` | :heavy_check_mark: | Generated code has intermediate "non-type preserving" steps |
 | `min_height.sus` | :x: | |
 | `mkSingletonList.sus` | :heavy_check_mark: | |
-| `natToInt.sus` | :heavy_check_mark: | |
+| `natToInt.sus` | :heavy_check_mark: | "Unary naturals" to `int` (essentially a length function) |
 | `replicate.sus` | :x: | |
 | `self_append.syn` | :x: | |
 | `spatial_append.syn` | :heavy_check_mark: | |
