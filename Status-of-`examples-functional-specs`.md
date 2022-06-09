@@ -1,0 +1,30 @@
+As of [this commit](https://github.com/roboguy13/suslik/tree/eaa623c6a47a20911d3086e07a353eba9fb4366e/examples/functional-specs)
+
+| Name | Status | Notes
+| --- | --- | --- |
+| `append.sus` | :heavy_check_mark: | |
+| `append_cons_map.syn` | :x: | |
+| `cons_map.syn` | :heavy_check_mark: | |
+| `div.sus` | :x: | Filename should be updated |
+| `duplicate.syn` | :heavy_check_mark: | |
+| `filter.sus` | :x: | |
+| `flatten_leaf_tree.sus` | :x: | |
+| `flatten_leaf_tree.syn` | :x: | |
+| `fold.sus` | :heavy_check_mark: | |
+| `foldMap.sus` | :heavy_check_mark: | |
+| `free_leaf_tree.syn` | :heavy_check_mark: | |
+| `intToNat.sus` | N/A | Spec not yet done (ints to unary naturals) |
+| `lookup.syn` | :x: | |
+| `map-times2.sus` | :heavy_check_mark: | The code is partially given in the file. Synthesis fills in the hole |
+| `map-sum.syn` | :heavy_check_mark: | Generated code has intermediate "non-type preserving" steps |
+| `min_height.sus` | :x: | |
+| `mkSingletonList.sus` | :heavy_check_mark: | |
+| `natToInt.sus` | :heavy_check_mark: | |
+| `replicate.sus` | :x: | |
+| `self_append.syn` | :x: | |
+| `spatial_append.syn` | :heavy_check_mark: | |
+| `subseq.sus` | :x: | This uses a `subseq_of` predicate |
+| `subseqs.sus` | N/A | Specification incomplete |
+| `unfold.sus` | N/A | Currently used as a scratchpad |
+| `zero-le7.sus` | :heavy_check_mark: | While this synthesizes something that is spec-correct, its behavior might be unexpected |
+| `zip.sus` | :x: | |
