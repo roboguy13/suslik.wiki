@@ -1,3 +1,11 @@
+
+| Symbol | Meaning |
+| --- | --- |
+| :heavy_check_mark: | Synthesizes apparently correct code |
+| :x: | Does not synthesize |
+| :question: | Synthesizes "incorrect" code |
+| N/A | See notes |
+
 In the directory `examples/functional-specs` as of [this commit](https://github.com/roboguy13/suslik/tree/ed79f4ee18f66dbac056a7190d3048de0b24b2f0/examples/functional-specs)
 
 | Name | Status | Notes
