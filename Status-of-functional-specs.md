@@ -1,4 +1,4 @@
-In the directory `examples/functional-specs` as of [this commit](https://github.com/roboguy13/suslik/tree/eaa623c6a47a20911d3086e07a353eba9fb4366e/examples/functional-specs)
+In the directory `examples/functional-specs` as of [this commit](https://github.com/roboguy13/suslik/tree/26e72a30efdf24c593d4e594d3adcc9b8a000ffc/examples/functional-specs)
 
 | Name | Status | Notes
 | --- | --- | --- |
@@ -25,6 +25,7 @@ In the directory `examples/functional-specs` as of [this commit](https://github.
 | `spatial_append.syn` | :heavy_check_mark: | |
 | `subseq.sus` | :x: | This uses a `subseq_of` predicate |
 | `subseqs.sus` | N/A | Specification incomplete |
+| `take.syn` | :question: | Synthesized code seems incorrect |
 | `unfold.sus` | N/A | Currently used as a scratchpad |
 | `zero-le7.sus` | :heavy_check_mark: | While this synthesizes something that is spec-correct, its behavior might be unexpected |
 | `zip.sus` | :x: | |
