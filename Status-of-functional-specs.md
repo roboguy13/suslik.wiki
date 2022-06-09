@@ -3,7 +3,7 @@
 | --- | --- |
 | :heavy_check_mark: | Synthesizes apparently correct code |
 | :x: | Does not synthesize |
-| :question: | Synthesizes "incorrect" code |
+| :grey_question: | Synthesizes "incorrect" code |
 | N/A | See notes |
 
 In the directory `examples/functional-specs` as of [this commit](https://github.com/roboguy13/suslik/tree/ed79f4ee18f66dbac056a7190d3048de0b24b2f0/examples/functional-specs)
@@ -12,7 +12,7 @@ In the directory `examples/functional-specs` as of [this commit](https://github.
 | --- | --- | --- |
 | `append.sus` | :heavy_check_mark: | |
 | `append_cons_map.syn` | :x: | |
-| `cons_map.syn` | :heavy_check_mark: :question: | |
+| `cons_map.syn` | :heavy_check_mark: :grey_question: | |
 | `div.sus` | :x: | Filename should be updated |
 | `duplicate.syn` | :heavy_check_mark: | |
 | `filter.sus` | :x: | |
@@ -24,9 +24,9 @@ In the directory `examples/functional-specs` as of [this commit](https://github.
 | `intToNat.sus` | N/A | Spec not yet done (ints to unary naturals) |
 | `lookup.syn` | :x: | |
 | `map-times2.sus` | :heavy_check_mark: | The code is partially given in the file. Synthesis fills in the hole |
-| `map-sum.syn` | :question: | Synthesized code has unexpected behavior (does not sum) |
+| `map-sum.syn` | :grey_question: | Synthesized code has unexpected behavior (does not sum) |
 | `maximum.syn` | :heavy_check_mark: | |
-| `maximum_map_sum.syn` | :question: | Synthesizes "incorrect" code (no summing) |
+| `maximum_map_sum.syn` | :grey_question: | Synthesizes "incorrect" code (no summing) |
 | `min_height.sus` | :x: | |
 | `mkSingletonList.sus` | :heavy_check_mark: | |
 | `natToInt.sus` | :heavy_check_mark: | "Unary naturals" to `int` (essentially a length function, using `foldI`) |
@@ -35,7 +35,7 @@ In the directory `examples/functional-specs` as of [this commit](https://github.
 | `spatial_append.syn` | :heavy_check_mark: | |
 | `subseq.sus` | :x: | This uses a `subseq_of` predicate |
 | `subseqs.sus` | N/A | Specification incomplete |
-| `take.syn` | :question: | Synthesized code seems incorrect |
+| `take.syn` | :grey_question: | Synthesized code seems incorrect |
 | `unfold.sus` | N/A | Currently used as a scratchpad |
 | `zero-le7.sus` | :heavy_check_mark: | While this synthesizes something that is spec-correct, its behavior might be unexpected |
 | `zip.sus` | :x: | |
