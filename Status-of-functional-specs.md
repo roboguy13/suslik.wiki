@@ -4,7 +4,7 @@ In the directory `examples/functional-specs` as of [this commit](https://github.
 | --- | --- | --- |
 | `append.sus` | :heavy_check_mark: | |
 | `append_cons_map.syn` | :x: | |
-| `cons_map.syn` | :heavy_check_mark: | |
+| `cons_map.syn` | :heavy_check_mark: :question: | |
 | `div.sus` | :x: | Filename should be updated |
 | `duplicate.syn` | :heavy_check_mark: | |
 | `filter.sus` | :x: | |
