@@ -1,4 +1,4 @@
-As of [this commit](https://github.com/roboguy13/suslik/tree/eaa623c6a47a20911d3086e07a353eba9fb4366e/examples/functional-specs)
+In the directory `examples/functional-specs` as of [this commit](https://github.com/roboguy13/suslik/tree/eaa623c6a47a20911d3086e07a353eba9fb4366e/examples/functional-specs)
 
 | Name | Status | Notes
 | --- | --- | --- |
