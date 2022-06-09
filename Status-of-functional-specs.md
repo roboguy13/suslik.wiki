@@ -18,6 +18,7 @@ In the directory `examples/functional-specs` as of [this commit](https://github.
 | `map-times2.sus` | :heavy_check_mark: | The code is partially given in the file. Synthesis fills in the hole |
 | `map-sum.syn` | :x: | Generated code has unexpected behavior (does not sum) |
 | `maximum.syn` | :heavy_check_mark: | |
+| `maximum_map_sum.syn` | :x: | Synthesizes "incorrect" code (no summing) |
 | `min_height.sus` | :x: | |
 | `mkSingletonList.sus` | :heavy_check_mark: | |
 | `natToInt.sus` | :heavy_check_mark: | "Unary naturals" to `int` (essentially a length function, using `foldI`) |
