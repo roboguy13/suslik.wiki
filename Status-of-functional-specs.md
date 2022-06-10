@@ -25,7 +25,7 @@ In the directory `examples/functional-specs` as of [this commit](https://github.
 | `intToNat.sus` | N/A | Spec not yet done (ints to unary naturals) |
 | `lookup.syn` | :x: | |
 | `map-times2.sus` | :heavy_check_mark: :eight_spoked_asterisk: | The code is partially given in the file. Synthesis fills in the hole |
-| `map-sum.syn` | :heavy_check_mark: :grey_question: | |
+| `map-sum.syn` | :heavy_check_mark: :grey_question: :eight_spoked_asterisk: | |
 | `maximum.syn` | :heavy_check_mark: | |
 | `maximum_map_sum.syn` | :grey_question: | Synthesizes "incorrect" code (no summing) |
 | `min_height.sus` | :x: | |
