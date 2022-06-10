@@ -7,7 +7,7 @@
 | :eight_spoked_asterisk: | Example with an unusual aspect |
 | N/A | See notes |
 
-In the directory `examples/functional-specs` as of [this commit](https://github.com/roboguy13/suslik/tree/931c37cf1961df996d5ea0e515d0a9905dbc831e/examples/functional-specs)
+In the directory `examples/functional-specs` as of [this commit](https://github.com/roboguy13/suslik/tree/2b5b05004fab9eb95825dff7950c3bf1a5bd36f6/examples/functional-specs)
 
 | Name | Status | Notes
 | --- | --- | --- |
