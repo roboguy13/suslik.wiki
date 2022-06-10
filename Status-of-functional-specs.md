@@ -7,7 +7,7 @@
 | :eight_spoked_asterisk: | Example with an unusual aspect |
 | N/A | See notes |
 
-In the directory `examples/functional-specs` as of [this commit](https://github.com/roboguy13/suslik/tree/ed79f4ee18f66dbac056a7190d3048de0b24b2f0/examples/functional-specs)
+In the directory `examples/functional-specs` as of [this commit](https://github.com/roboguy13/suslik/tree/931c37cf1961df996d5ea0e515d0a9905dbc831e/examples/functional-specs)
 
 | Name | Status | Notes
 | --- | --- | --- |
@@ -25,7 +25,7 @@ In the directory `examples/functional-specs` as of [this commit](https://github.
 | `intToNat.sus` | N/A | Spec not yet done (ints to unary naturals) |
 | `lookup.syn` | :x: | |
 | `map-times2.sus` | :heavy_check_mark: :eight_spoked_asterisk: | The code is partially given in the file. Synthesis fills in the hole |
-| `map-sum.syn` | :grey_question: | Synthesized code has unexpected behavior (does not sum) |
+| `map-sum.syn` | :heavy_check_mark: :grey_question: | |
 | `maximum.syn` | :heavy_check_mark: | |
 | `maximum_map_sum.syn` | :grey_question: | Synthesizes "incorrect" code (no summing) |
 | `min_height.sus` | :x: | |
