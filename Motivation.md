@@ -6,7 +6,7 @@ Comparing this to the way a traditional Haskell compiler works, there are a few 
 
 In Haskell, "specifications" (Haskell code) uniquely specifies the generated object code (assuming the collection of `REWRITE` rules involved, if any, is confluent). While this can be useful, it also puts limits on how high-level the "specification" can be.
 
-We may not care about the specific behavior of one part of the program, so long as it satisfies a certain specification. For instance, we might not care how a list gets sorted, so long as it gets sorted.
+We may not care about the specific behavior of one part of the program, so long as it satisfies a certain specification. For instance, we might not care _how_ a list gets sorted, so long as it gets sorted.
 
 # 2. Memory behavior
 
