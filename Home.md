@@ -1,1 +1,1 @@
-Welcome to the suslik wiki!
+**See the [[Motivation page|Motivation]].**
