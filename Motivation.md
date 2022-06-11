@@ -1,6 +1,6 @@
 Our goal is, in essence, to synthesize C-like code from a Haskell-like specification.
 
-There are a few advantages to this, the first two of which are nearly complementary:
+Comparing this to the way a traditional Haskell compiler works, there are a few advantages to this. The first two advantages are nearly complementary:
 
 # 1. Higher-level specification
 
