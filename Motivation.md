@@ -24,8 +24,8 @@ This is also possible in Haskell, but it is less succinct as you must go through
 
 # 4. Expanding the expressiveness of SuSLik specifications
 
-In _Structuring the Synthesis of Heap-Manipulating Programs_ by Nadia Polikarpova and Ilya Sergey (2019), the beginning of the Motivation subsection states:
+In _Structuring the Synthesis of Heap-Manipulating Programs_ by Nadia Polikarpova and Ilya Sergey (2019), the beginning of the Motivation subsection of the Introduction states:
 
 > The goal of this work is to advance the state of the art in synthesizing provably correct heap-manipulating programs from declarative functional specifications.
 
-By adding new functional features, such as the ability to compose specification-level "functions," we extend SuSLik further towards this goal.
+By adding new functional features, such as the ability to compose specification-level "functions," we extend SuSLik further towards this goal. We are enriching SuSLik's declarative functional specification language.
