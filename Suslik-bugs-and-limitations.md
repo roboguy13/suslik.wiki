@@ -87,6 +87,12 @@ The number next to `Worklist` does not increase _every_ time this is printed, bu
 
 Also, after the first item, every new item seems to be `TryCall-NilNotLval-Close[37]`.
 
+## Possible workaround/alternate approach
+
+Instead of relying entirely on SuSLik to do everything, including sequencing, we could bring this "outside" of SuSLik. We could have a program which uses SuSLik to synthesize the functions that make up the "sequence," but then the program itself combines these function calls to generate SuSLik-style C-like code.
+
+Since the problem of creating such a sequence of function calls is fully determined by the specification, this seems like a relatively reasonable approach: we do not really need the power of synthesis to solve this particular part of the "synthesis from Haskell-like specification" problem.
+
 
 #  <a name="sorted"> </a> Limitation: Sorted data structures require hard-coded bounds (?)
 
