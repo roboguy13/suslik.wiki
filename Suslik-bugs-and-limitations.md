@@ -7,10 +7,86 @@
 
 | Name | Kind | Status |
 | --- | --- | --- |
+| [Cannot "verify" some synthesized code, but can verify other synthesized code](#verify) | Bug(?) | :book: Ongoing research |
 | [Sorted data structures require hard-coded bounds](#sorted) | Limitation | :book: Ongoing research |
 | [No higher-order predicates](#higher-order) | Limitation | :heavy_check_mark: :eight_spoked_asterisk: |
 
 :eight_spoked_asterisk: Partially implemented with some limitations (no nested predicate abstractions, cannot use inductive predicates as predicate abstractions, cannot use predicate abstractions in inductive definitions)
+
+# <a name="verify"> </a> Bug(?): Cannot "verify" some synthesized code, but can verify other synthesized code
+
+There is surprising behavior when you try to fill the function body in with code that it already synthesized on a separate SuSLik run. In some cases, it will accept it and in other cases it will reject it. It seems like it there are at least two broad reasons it will reject code that it generated:
+A variable name in the synthesized implementation conflicts with a ghost variable from the specification
+There is no such conflicting names, but it still rejects the program for reasons that, so far, remain unclear to me
+I'm guessing that, at least, item 1 is not intended behavior. I'm not sure about item 2. It seems like an item 2-style rejection is usually a time-out. I'm guessing it is related to recursion, based on the following example. Additionally, when I try to use interactive mode, it seems that it's having problems specifically on the recursive call.
+
+Here is one example of a program which is rejected in this way:
+
+```
+void maximum_fn(loc x, loc y)
+  { sll(x, s) ** y :-> 0 }
+  { y :-> r ** maximum(x, r, s) }
+{
+  if (x == 0) {
+  } else {
+    let v = *x;
+    let n = *(x + 1);
+    maximum_fn(n, y);
+    let r = *y;
+    *y = r <= v ? v : r;
+  }
+}
+```
+
+The body is just the code that SuSLik itself synthesized. Interestingly, if I instead write this, it correctly synthesizes the rest of the function:
+
+```
+void maximum_fn(loc x, loc y)
+  { sll(x, s) ** y :-> 0 }
+  { y :-> r ** maximum(x, r, s) }
+{
+  if (x == 0) {
+  } else {
+    let v = *x;
+    let n = *(x + 1);
+    ??
+  }
+}
+```
+
+But if I take this and I just add the recursive call, it the synthesizer seems to diverge again:
+
+```
+void maximum_fn(loc x, loc y)
+  { sll(x, s) ** y :-> 0 }
+  { y :-> r ** maximum(x, r, s) }
+{
+  if (x == 0) {
+  } else {
+    let v = *x;
+    let n = *(x + 1);
+    maximum_fn(n, y);
+    ??
+  }
+}
+```
+
+I've tried interactive mode using the above code block. It looks as though one of the "paths" through the synthesis is infinitely long if I keep selecting the first suggested rule after a certain point (the rule in question is Unify). If SuSLik reaches this point and it tries the options in the order they are listed in interactive mode, this could explain why SuSLik is diverging.
+
+## A comparison of the rules SuSLik is using
+
+The `-r 1` command-line option allows us to see which derivation rules SuSLik is using while it's running. Using this, we can compare the results from the correct synthesis to the (apparent) infinite loop SuSLik enters.
+
+In the incomplete snippet _with_ the recursive call, SuSLik ends up in an apparently infinite loop that involves it printing lines like this in the derivation trace:
+
+```
+Worklist (242): ...(249)-Unify-SubstExist-SubstExist[37] ...(247)-TryCall-NilNotLval-TryCall[37] ...(247)-TryCall-NilNotLval-Close[37] ...(247)-TryCall-NilNotLval-Close[37] ...(245)-TryCall-NilNotLval-Close[37] ...(245)-TryCall-NilNotLval-Close[37] ...(243)-TryCall-NilNotLvalClose[37] ...(243)-TryCall-NilNotLval-Close[37] ...(241)-TryCall-NilNotLval-Close[37] ...(241)-TryCall-NilNotLval-Close[37] ..(239)-TryCall-NilNotLval-Close[37] ...(239)-TryCall-NilNotLval-Close[37] ...(237)-TryCall-NilNotLval-Close[37] ...(237)-TryCall-NilNotLval-Close[37] ...
+```
+
+The number next to `Worklist` does not increase every time this is printed, but it does seem to frequently increase. Maybe more items are being added to the worklist while nothing is being removed?
+
+Also, after the first item, every new item seems to be `TryCall-NilNotLval-Close[37]`.
+
 
 #  <a name="sorted"> </a> Limitation: Sorted data structures require hard-coded bounds (?)
 
