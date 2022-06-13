@@ -22,7 +22,7 @@ Predictable memory behavior can be especially important in embedded systems and 
 
 We can directly give specifications that can only be synthesized through the use of an in-place algorithm. Such algorithms are often more efficient than any non-in-place equivalent.
 
-This is also possible in Haskell, but it is less succinct and somewhat more complex as you must go through (for example) the `ST` type. Defining and working with data structures that have cyclic structure, such as a doubly-linked list, is also more complex in Haskell.
+This is also possible in Haskell, but it is less succinct and somewhat more complex as you must go through (for example) the `ST` type. Defining and working with data structures that have certain kinds of cyclic structure, such as a doubly-linked list, is also more complex in Haskell.
 
 # 4. Expanding the expressiveness of SuSLik specifications
 
