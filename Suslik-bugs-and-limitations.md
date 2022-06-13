@@ -91,7 +91,7 @@ Also, after the first item, every new item seems to be `TryCall-NilNotLval-Close
 
 Instead of relying entirely on SuSLik to do everything, including sequencing, we could bring the problem of doing sequencing "outside" of SuSLik. We could have a program which uses SuSLik to synthesize the functions that make up the "sequence," but then the program itself combines these function calls to generate SuSLik-style C-like code.
 
-Since the problem of creating such a sequence of function calls is fully determined by the specification, this seems like a relatively reasonable approach: we do not really need the power of synthesis to solve this particular part of the "synthesis from Haskell-like specification" problem.
+Since the problem of creating such a sequence of function calls is fully uniquely determined by the specification, this seems like a relatively reasonable approach: we do not really need the power of synthesis to solve this particular part of the "synthesis from Haskell-like specification" problem.
 
 
 #  <a name="sorted"> </a> Limitation: Sorted data structures require hard-coded bounds (?)
