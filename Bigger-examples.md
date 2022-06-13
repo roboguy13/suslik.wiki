@@ -4,6 +4,19 @@ Furthermore, limitations exist in SuSLik as it currently stands. For example, it
 
 A list of possible examples:
 
+# Twitter waterflow problem
+
+A Haskell implementation from [here](https://chrisdone.com/posts/twitter-problem-loeb/):
+```
+water :: [Int] -> Int
+water h =
+  sum (zipWith (-)
+               (zipWith min
+                        (scanl1 max h)
+                        (scanr1 max h))
+               h)
+```
+
 # `subseqs`
 
 This function gives all of the subsequences of the argument list (see, for instance, *Algebra of Programming* by Bird and De Moor, Sec. 5.6). It can be implemented like this in Haskell:
