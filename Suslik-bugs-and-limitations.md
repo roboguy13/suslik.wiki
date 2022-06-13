@@ -83,7 +83,7 @@ In the incomplete snippet _with_ the recursive call, SuSLik ends up in an appare
 Worklist (242): ...(249)-Unify-SubstExist-SubstExist[37] ...(247)-TryCall-NilNotLval-TryCall[37] ...(247)-TryCall-NilNotLval-Close[37] ...(247)-TryCall-NilNotLval-Close[37] ...(245)-TryCall-NilNotLval-Close[37] ...(245)-TryCall-NilNotLval-Close[37] ...(243)-TryCall-NilNotLvalClose[37] ...(243)-TryCall-NilNotLval-Close[37] ...(241)-TryCall-NilNotLval-Close[37] ...(241)-TryCall-NilNotLval-Close[37] ..(239)-TryCall-NilNotLval-Close[37] ...(239)-TryCall-NilNotLval-Close[37] ...(237)-TryCall-NilNotLval-Close[37] ...(237)-TryCall-NilNotLval-Close[37] ...
 ```
 
-The number next to `Worklist` does not increase every time this is printed, but it does seem to frequently increase. Maybe more items are being added to the worklist while nothing is being removed?
+The number next to `Worklist` does not increase _every_ time this is printed, but it does seem to frequently increase. Maybe more items are being added to the worklist while nothing is being removed?
 
 Also, after the first item, every new item seems to be `TryCall-NilNotLval-Close[37]`.
 
