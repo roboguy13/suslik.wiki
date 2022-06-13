@@ -20,7 +20,7 @@ A variable name in the synthesized implementation conflicts with a ghost variabl
 There is no such conflicting names, but it still rejects the program for reasons that, so far, remain unclear to me
 I'm guessing that, at least, item 1 is not intended behavior. I'm not sure about item 2. It seems like an item 2-style rejection is usually a time-out. I'm guessing it is related to recursion, based on the following example. Additionally, when I try to use interactive mode, it seems that it's having problems specifically on the recursive call.
 
-Here is one example of a program which is rejected in this way:
+Here is one example of a program which is rejected in this way (this uses the `maximum` predicate defined [here](https://github.com/roboguy13/suslik/blob/57aace7b61aabfac1ce568fa2e3db3972c2411c3/examples/functional-specs/predicates.def#L431-L442)):
 
 ```
 void maximum_fn(loc x, loc y)
