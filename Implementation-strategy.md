@@ -1,4 +1,4 @@
-**Goal**: We want to write FP-style specifications in the SuSLik specification language. See [[Motivation]] and [[Bigger Examples]].
+**Goal**: We want to write FP-style specifications in the SuSLik specification language. See [[Motivation]] and [[Bigger Examples]]. (Note that all of the examples in the second link, by their nature, require sequential application of functions.)
 
 # Features to be implemented
 
