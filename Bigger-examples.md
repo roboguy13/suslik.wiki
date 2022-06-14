@@ -2,7 +2,7 @@ Using "functional-style" specifications, larger examples could be constructed if
 
 Furthermore, limitations exist in SuSLik as it currently stands. For example, it is unclear how to implement a `fold` which produces non-base type as its result (that is, not an `int`).
 
-For more information, and for references that correspond to the "**Requires**" lists below, see [this page](https://github.com/roboguy13/suslik/wiki/Implementation-strategy).
+For more information, and for references that correspond to the "**Requires**" lists below, see [this page](https://github.com/roboguy13/suslik/wiki/Implementation-strategy). All examples here, by their nature, require sequential function application.
 
 A list of possible examples:
 
