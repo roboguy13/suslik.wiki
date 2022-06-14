@@ -15,3 +15,11 @@
 6. `zip`
 
 7. `iterate`
+
+# General techniques for solving above items
+
+1. Implement as inductive predicate. This is possible for some of the features (such as folds that produce `int`s) but it appears to be impossible for other features (such as "sequential application")
+
+2. Partially generate SuSLik code which is then given to the synthesizer to finish generating and to verify the correctness of the partially generated piece. This could work for things such as sequential application but, as of right now, there seems to be a limitation or bug in SuSLik that [severely limits the success of this](https://github.com/roboguy13/suslik/wiki/Suslik-bugs-and-limitations#verify). If this limitation/bug can be fixed, this could be more useful. An advantage of this is that it should be a "sound-by-construction" way to "extend" SuSLik.
+
+3. Use SuSLik as one component of a larger system. This larger system could act as a sort of compiler for these FP-style specifications but it will use SuSLik whenever it reaches a part of a specification that does not uniquely determine an implementation (for example, a specification of a function that just says the function takes a binary tree and produces a list with the same items as the labels of the tree nodes).
