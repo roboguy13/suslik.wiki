@@ -25,3 +25,5 @@
 3. Use SuSLik as one component of a larger system. This larger system could act as a sort of compiler for these FP-style specifications but it will use SuSLik whenever it reaches a part of a specification that does not uniquely determine an implementation. For example, it would use SuSLik to synthesize a specification of a function that just says the function takes a binary tree and produces a list with the same items as the labels of the tree nodes.
 
 4. Extend SuSLik's synthesis process on a more fundamental level. This is more dangerous (and potentially more complex) than the above items, as it could make SuSLik less sound if there is a bug in either the design or the implementation of the extension.
+
+Both 2 and 3 are sort of like multi-pass compilers, where one of the stages involves running a synthesizer and the other is a more traditional compiler pass.
