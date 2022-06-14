@@ -2,9 +2,13 @@ Using "functional-style" specifications, larger examples could be constructed if
 
 Furthermore, limitations exist in SuSLik as it currently stands. For example, it is unclear how to implement a `fold` which produces non-base type as its result (that is, not an `int`).
 
+For more information, and for references that correspond to the "**Requires**" lists below, see [this page](https://github.com/roboguy13/suslik/wiki/Implementation-strategy).
+
 A list of possible examples:
 
 # Twitter waterflow problem
+
+**Requires**: Sequential application, `zipWith`, `scanl1`, `scanr1` (note that `scanr` is partially working).
 
 A Haskell implementation from [here](https://chrisdone.com/posts/twitter-problem-loeb/):
 ```
@@ -18,6 +22,8 @@ water h =
 ```
 
 # `subseqs`
+
+**Requires**: "Spatial" folds, sequential application
 
 This function gives all of the subsequences of the argument list (see, for instance, *Algebra of Programming* by Bird and De Moor, Sec. 5.6). It can be implemented like this in Haskell:
 
@@ -74,6 +80,8 @@ predicate subseq_of(loc xs, set subsetS, set s) {
 
 # `minfree`
 
+**Requires**: A specification-level representation of infinite lists or an alternate, equivalent, specification without infinite lists
+
 The smallest natural number not in a list of natural numbers. In Haskell (from *Pearls of Functional Algorithm Design* by Bird, Ch. 1):
 
 ```
@@ -84,6 +92,8 @@ minfree xs = head ([0..] \\ xs)
 where `us \\ vs` is like a set difference operation, but for lists.
 
 # `minHeightTree`
+
+**Requires**: Sequential application, `trees` implementation
 
 Find a tree of minimum height with the given list of `int`s at the fringes: every leaf is an `int` from the list and every element in the list is at one leaf (from *Pearls of Functional Algorithm Design* by Bird, Ch. 7):
 
@@ -104,6 +114,8 @@ void minHeightTree(loc x, loc y)
 `trees` gives a list of all trees obeying the above condition, but ignoring height.
 
 # `maxNonSegSum`
+
+**Requires**: Sequential application, `zip`, `filter`
 
 Maximum sum of all the *non*-segments of a list: a non-segment `ns` of a list `xs` is a list which consists of elements of `xs` that do not occur as a contiguous subsequence of `xs` (from *Pearls of Functional Algorithm Design* by Bird, Ch. 11):.
 
