@@ -16,7 +16,7 @@
 
 7. `iterate`
 
-# General techniques for solving above items
+# General techniques for implementing above features
 
 1. Implement as inductive predicate. This is possible for some of the features (such as folds that produce `int`s) but it appears to be impossible for other features (such as "sequential application")
 
