@@ -30,6 +30,6 @@ In _Structuring the Synthesis of Heap-Manipulating Programs_ by Nadia Polikarpov
 
 > The goal of this work is to advance the state of the art in synthesizing provably correct heap-manipulating programs from declarative functional specifications.
 
-By adding new FP-like features, such as the ability to compose specification-level "functions," we extend SuSLik further towards this goal.
+By adding new features, such as the ability to compose specification-level "functions," we extend SuSLik further towards this goal.
 
 We are enriching SuSLik's declarative specification language.
