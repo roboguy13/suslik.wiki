@@ -5,6 +5,7 @@
 | :x: | Does not synthesize |
 | :grey_question: | Synthesizes "incorrect" code |
 | :eight_spoked_asterisk: | Example with an unusual aspect |
+| :large_orange_diamond: | Partially working |
 | N/A | See notes |
 
 In the directory `examples/functional-specs` as of [this commit](https://github.com/roboguy13/suslik/tree/2b5b05004fab9eb95825dff7950c3bf1a5bd36f6/examples/functional-specs)
@@ -32,6 +33,7 @@ In the directory `examples/functional-specs` as of [this commit](https://github.
 | `mkSingletonList.sus` | :heavy_check_mark: | |
 | `natToInt.sus` | :heavy_check_mark: | "Unary naturals" to `int` (essentially a length function, using `foldI`) |
 | `replicate.sus` | :x: | |
+| `running_sum.sus` | :large_orange_diamond: | Demonstrates `scanr` which partially working (see [this issue](https://github.com/roboguy13/suslik/issues/2)) |
 | `self_append.syn` | :x: | |
 | `spatial_append.syn` | :heavy_check_mark: | |
 | `subseq.sus` | :x: | This uses a `subseq_of` predicate |
