@@ -21,8 +21,8 @@ In the directory `examples/functional-specs`
 | `filter.sus` | :x: | |
 | `flatten_leaf_tree.sus` | :x: | |
 | `flatten_leaf_tree.syn` | :x: | |
-| `fold.sus` | :heavy_check_mark: | |
-| `foldMap.sus` | :heavy_check_mark: | |
+| `fold.sus` | :heavy_check_mark: | `fold` list of `int`s into a single `int` |
+| `foldMap.sus` | :heavy_check_mark: | `map` and then `fold` over the resulting list using `foldMap` predicate |
 | `free_leaf_tree.syn` | :heavy_check_mark: | |
 | `intToNat.sus` | N/A | Spec not yet done (ints to unary naturals) |
 | `lookup.syn` | :x: | |
