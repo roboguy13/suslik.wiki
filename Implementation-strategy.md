@@ -26,4 +26,6 @@
 
 4. Extend SuSLik's synthesis process on a more fundamental level. This is more dangerous (and potentially more complex) than the above items, as it could make SuSLik less sound if there is a bug in either the design or the implementation of the extension.
 
+   One way this could be done: Add new types of ghost variables beyond just `int`s and `intsets` (such as one which can represent the structure of a list-of-lists).
+
 Both 2 and 3 are sort of like multi-pass compilers, where one of the passes involves running a synthesizer and the other is a more traditional compiler pass.
