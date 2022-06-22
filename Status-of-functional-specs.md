@@ -15,7 +15,7 @@ In the directory `examples/functional-specs` as of [this commit](https://github.
 | `append.sus` | :heavy_check_mark: | |
 | `append_cons_map.syn` | :x: | |
 | `concat.sus` | :heavy_check_mark: | Flatten a list of lists into a list |
-| `cons_map.syn` | :heavy_check_mark: :grey_question: | |
+| `cons_map.syn` | :heavy_check_mark: :grey_question: | `map (x:)` |
 | `div.sus` | :x: | Filename should be updated |
 | `duplicate.syn` | :heavy_check_mark: | |
 | `filter.sus` | :x: | |
