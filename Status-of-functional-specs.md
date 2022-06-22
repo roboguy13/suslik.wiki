@@ -12,9 +12,9 @@ In the directory `examples/functional-specs`
 
 | Name | Status | Notes | Haskell
 | --- | --- | --- | --- |
-| `append.sus` | :heavy_check_mark: | | xs ++ ys |
+| `append.sus` | :heavy_check_mark: | | `xs ++ ys` |
 | `append_cons_map.syn` | :x: | | |
-| `concat.sus` | :heavy_check_mark: | Flatten a list of lists into a list | concat xs |
+| `concat.sus` | :heavy_check_mark: | Flatten a list of lists into a list | `concat xs` |
 | `cons_map.syn` | :heavy_check_mark: :grey_question: | `map (x:)` | `map (x:)` |
 | `div.sus` | :x: | Filename should be updated |
 | `duplicate.syn` | :heavy_check_mark: | |
