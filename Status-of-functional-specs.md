@@ -8,7 +8,7 @@
 | :large_orange_diamond: | Partially working |
 | N/A | See notes |
 
-In the directory `examples/functional-specs` as of [this commit](https://github.com/roboguy13/suslik/tree/2b5b05004fab9eb95825dff7950c3bf1a5bd36f6/examples/functional-specs)
+In the directory `examples/functional-specs`
 
 | Name | Status | Notes
 | --- | --- | --- |
