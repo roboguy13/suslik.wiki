@@ -17,7 +17,7 @@ In the directory `examples/functional-specs`
 | `concat.sus` | :heavy_check_mark: | Flatten a list of lists into a list | `concat xs` |
 | `cons_map.syn` | :heavy_check_mark: :grey_question: | `map (x:)` | `map (x:)` |
 | `div.sus` | :x: | Filename should be updated |
-| `duplicate.syn` | :heavy_check_mark: | |
+| `duplicate.syn` | :heavy_check_mark: | | `(x, x)` |
 | `filter.sus` | :x: | | `filter (>7) xs` |
 | `flatten_leaf_tree.sus` | :x: | |
 | `flatten_leaf_tree.syn` | :x: | |
