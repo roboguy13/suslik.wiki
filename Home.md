@@ -45,3 +45,4 @@ In the directory `examples/functional-specs`
 | `take.syn` | :grey_question: | Synthesized code seems incorrect | `take n xs` |
 | `zero-le7.sus` | :heavy_check_mark: | While this synthesizes something that is spec-correct, its behavior might be unexpected |
 | `zip.sus` | :x: | |
+| `zipWith_add.sus` | :x: | | `zipWith (+) xs ys` |
