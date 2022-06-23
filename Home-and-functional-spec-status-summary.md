@@ -26,8 +26,8 @@ In the directory `examples/functional-specs`
 | `cons_map.syn` | :heavy_check_mark: :grey_question: | `map (x:)` | `map (x:)` |
 | `filter.sus` | :x: | | `filter (>7) xs` |
 | `fold.sus` | :heavy_check_mark: | `fold` list of `int`s into a single `int` | `foldr (+) 0 xs` |
-| `foldMap.sus` | :heavy_check_mark: | `map` and then `fold` over the resulting list using `foldMap` predicate | `foldr (+) 0 (map (*2) xs)`
-| `foldScanr.sus` | :heavy_check_mark: | A demonstration of composition | `sum (scanr (+) 0 xss)` |
+| `foldMap.sus` | :heavy_check_mark: | Demonstration of composition | `foldr (+) 0 (map (*2) xs)`
+| `foldScanr.sus` | :heavy_check_mark: | Demonstration of composition | `sum (scanr (+) 0 xss)` |
 | `intToNat.sus` | N/A | Spec not yet done (ints to unary naturals) | `replicate n 0` |
 | `map-times2.sus` | :heavy_check_mark: :eight_spoked_asterisk: | The code is partially given in the file. Synthesis fills in the hole | `map (*2)` |
 | `map-sum.syn` | :heavy_check_mark: :grey_question: :eight_spoked_asterisk: | | `map sum xss` |
