@@ -29,7 +29,8 @@ In the directory `examples/functional-specs`
 | `map-times2.sus` | :heavy_check_mark: :eight_spoked_asterisk: | The code is partially given in the file. Synthesis fills in the hole | `map (*2)` |
 | `map-sum.syn` | :heavy_check_mark: :grey_question: :eight_spoked_asterisk: | | `map sum xss` |
 | `maximum.syn` | :heavy_check_mark: | | `maximum xs` |
-| `maximum_map_sum.syn` | :grey_question: | Synthesizes "incorrect" code (no summing) | `maximum (map sum xss)`
+| `maximum_map_sum.syn` | :grey_question: | Synthesizes "incorrect" code (no summing) | `maximum (map sum xss)` |
+| `maximum_map_sum_seq.zyn` | :heavy_check_mark: | Uses extra arguments as intermediate storage | `maximum (map sum xss)` |
 | `min_height.sus` | :x: | |
 | `mkSingletonList.sus` | :heavy_check_mark: | | `x : []` |
 | `natToInt.sus` | :heavy_check_mark: | "Unary naturals" to `int` (essentially a length function, using `foldI`) |
