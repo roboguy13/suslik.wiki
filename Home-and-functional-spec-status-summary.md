@@ -13,7 +13,6 @@
 | :heavy_check_mark: | Synthesizes apparently correct code |
 | :x: | Does not synthesize |
 | :grey_question: | Synthesizes "incorrect" code |
-| :eight_spoked_asterisk: | Example with an unusual aspect |
 | :large_orange_diamond: | Partially working |
 | N/A | See notes |
 
@@ -29,8 +28,8 @@ In the directory `examples/functional-specs`
 | `foldMap.sus` | :heavy_check_mark: | | `foldr (+) 0 (map (*2) xs)`
 | `foldScanr.sus` | :heavy_check_mark: | Demonstration of composition | `sum (scanr (+) 0 xss)` |
 | `intToNat.sus` | N/A | Spec not yet done (ints to unary naturals) | `replicate n 0` |
-| `map-times2.sus` | :heavy_check_mark: :eight_spoked_asterisk: | The code is partially given in the file. Synthesis fills in the hole | `map (*2)` |
-| `map-sum.syn` | :heavy_check_mark: :grey_question: :eight_spoked_asterisk: | | `map sum xss` |
+| `map-times2.sus` | :heavy_check_mark: | The code is partially given in the file. Synthesis fills in the hole | `map (*2)` |
+| `map-sum.syn` | :heavy_check_mark: :grey_question: | | `map sum xss` |
 | `maximum.syn` | :heavy_check_mark: | | `maximum xs` |
 | `maximum_map_sum.syn` | :grey_question: | Synthesizes "incorrect" code (no summing) | `maximum (map sum xss)` |
 | `maximum_map_sum_seq.sus` | :heavy_check_mark: | Demonstration of composition | `maximum (map sum xss)` |
