@@ -23,6 +23,7 @@ In the directory `examples/functional-specs`
 | `flatten_leaf_tree.syn` | :x: | |
 | `fold.sus` | :heavy_check_mark: | `fold` list of `int`s into a single `int` | `foldr (+) 0 xs` |
 | `foldMap.sus` | :heavy_check_mark: | `map` and then `fold` over the resulting list using `foldMap` predicate | `foldr (+) 0 (map (*2) xs)`
+| `foldScanr.sus` | :heavy_check_mark: | A demonstration of composition | `sum (scanr (+) 0 xss)` |
 | `free_leaf_tree.syn` | :heavy_check_mark: | |
 | `intToNat.sus` | N/A | Spec not yet done (ints to unary naturals) |
 | `lookup.syn` | :x: | |
