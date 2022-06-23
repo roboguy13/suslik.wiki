@@ -22,7 +22,7 @@ In the directory `examples/functional-specs`
 | --- | --- | --- | --- |
 | `append.sus` | :heavy_check_mark: | | `xs ++ ys` |
 | `concat.sus` | :heavy_check_mark: | Flatten a list of lists into a list | `concat xs` |
-| `cons_map.syn` | :grey_question: | `map (x:)` | `map (x:)` |
+| `cons_map.syn` | :grey_question: | | `map (x:)` |
 | `filter.sus` | :x: | | `filter (>7) xs` |
 | `fold.sus` | :heavy_check_mark: | `fold` list of `int`s into a single `int` | `foldr (+) 0 xs` |
 | `foldMap.sus` | :heavy_check_mark: | | `foldr (+) 0 (map (*2) xs)`
