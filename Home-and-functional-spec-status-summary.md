@@ -6,6 +6,7 @@
 - [[Status of functional specs]]
 
 # Summary of functional specs status
+(summarized from [[here | Status of functional specs]])
 
 | Symbol | Meaning |
 | --- | --- |
@@ -21,7 +22,6 @@ In the directory `examples/functional-specs`
 | Name | Status | Notes | Haskell
 | --- | --- | --- | --- |
 | `append.sus` | :heavy_check_mark: | | `xs ++ ys` |
-| `append_cons_map.syn` | :x: | | |
 | `concat.sus` | :heavy_check_mark: | Flatten a list of lists into a list | `concat xs` |
 | `cons_map.syn` | :heavy_check_mark: :grey_question: | `map (x:)` | `map (x:)` |
 | `filter.sus` | :x: | | `filter (>7) xs` |
