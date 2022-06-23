@@ -26,14 +26,14 @@ In the directory `examples/functional-specs`
 | `cons_map.syn` | :heavy_check_mark: :grey_question: | `map (x:)` | `map (x:)` |
 | `filter.sus` | :x: | | `filter (>7) xs` |
 | `fold.sus` | :heavy_check_mark: | `fold` list of `int`s into a single `int` | `foldr (+) 0 xs` |
-| `foldMap.sus` | :heavy_check_mark: | Demonstration of composition | `foldr (+) 0 (map (*2) xs)`
+| `foldMap.sus` | :heavy_check_mark: | | `foldr (+) 0 (map (*2) xs)`
 | `foldScanr.sus` | :heavy_check_mark: | Demonstration of composition | `sum (scanr (+) 0 xss)` |
 | `intToNat.sus` | N/A | Spec not yet done (ints to unary naturals) | `replicate n 0` |
 | `map-times2.sus` | :heavy_check_mark: :eight_spoked_asterisk: | The code is partially given in the file. Synthesis fills in the hole | `map (*2)` |
 | `map-sum.syn` | :heavy_check_mark: :grey_question: :eight_spoked_asterisk: | | `map sum xss` |
 | `maximum.syn` | :heavy_check_mark: | | `maximum xs` |
 | `maximum_map_sum.syn` | :grey_question: | Synthesizes "incorrect" code (no summing) | `maximum (map sum xss)` |
-| `maximum_map_sum_seq.sus` | :heavy_check_mark: | Uses extra arguments as intermediate storage | `maximum (map sum xss)` |
+| `maximum_map_sum_seq.sus` | :heavy_check_mark: | Demonstration of composition | `maximum (map sum xss)` |
 | `min_height.sus` | N/A | Spec not yet done |
 | `mkSingletonList.sus` | :heavy_check_mark: | | `x : []` |
 | `natToInt.sus` | :heavy_check_mark: | "Unary naturals" to `int` (essentially a length function, using `foldI`) | `length xs` |
