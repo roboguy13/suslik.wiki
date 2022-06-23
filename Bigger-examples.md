@@ -8,7 +8,7 @@ A list of possible examples:
 
 # Twitter waterflow problem
 
-**Requires**: Sequential application, `zipWith`, `scanl1`, `scanr1` (note that `scanr` is partially working).
+**Requires**: Sequential application, `zipWith`, `scanl1`, `scanr1` (note that [`scanr` is partially working](https://github.com/roboguy13/suslik/issues/2)).
 
 A Haskell implementation from [here](https://chrisdone.com/posts/twitter-problem-loeb/):
 ```
