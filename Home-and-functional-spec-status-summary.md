@@ -41,6 +41,6 @@ In the directory `examples/functional-specs`
 | `self_append.syn` | :x: | | `xs ++ xs` |
 | `spatial_append.syn` | :heavy_check_mark: | | `xs ++ ys` |
 | `subseq.sus` | :x: | This uses a `subseq_of` predicate |
-| `take.syn` | :grey_question: | Synthesized code seems incorrect |
+| `take.syn` | :grey_question: | Synthesized code seems incorrect | `take n xs` |
 | `zero-le7.sus` | :heavy_check_mark: | While this synthesizes something that is spec-correct, its behavior might be unexpected |
 | `zip.sus` | :x: | |
