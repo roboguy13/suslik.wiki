@@ -20,7 +20,7 @@ In the directory `examples/functional-specs`
 
 | Name | Status | Notes | Haskell
 | --- | --- | --- | --- |
-| `append.sus` | :heavy_check_mark: | | `xs ++ ys` |
+| `append.sus` | :heavy_check_mark: | `([1,2,3], [10,100,1000])` :arrow_right: `[1,2,3,10,100,1000]` | `xs ++ ys` |
 | `concat.sus` | :heavy_check_mark: | Flatten a list of lists into a list | `concat xs` |
 | `cons_map.syn` | :grey_question: | `(-23, [[1,2,3], [4,5,6]])` :arrow_right: `[[-23,1,2,3],[-23,4,5,6]]` | `map (x:)` |
 | `filter.sus` | :x: | | `filter (>7) xs` |
