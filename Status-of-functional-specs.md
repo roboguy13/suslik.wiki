@@ -1,4 +1,4 @@
-Note: This could get out of sync with [[Home]]. First priority will go towards updating [[Home]].
+**Note: This could get out of sync with [[Home]]. First priority will go towards updating [[Home]].**
 
 | Symbol | Meaning |
 | --- | --- |
