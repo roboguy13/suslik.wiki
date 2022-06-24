@@ -24,7 +24,7 @@ In the directory `examples/functional-specs`
 | `concat.sus` | :heavy_check_mark: | Flatten a list of lists into a list | `concat xs` |
 | `cons_map.syn` | :grey_question: | `(-23, [[1,2,3], [4,5,6]])` :arrow_right: `[[-23,1,2,3],[-23,4,5,6]]` | `map (x:)` |
 | `filter.sus` | :x: | | `filter (>7) xs` |
-| `fold.sus` | :heavy_check_mark: | (only on ints) `[1,2,3]` :arrow_right: `6` | `foldr (+) 0 xs` |
+| `fold.sus` | :heavy_check_mark: | (can only produce a single `int`) `[1,2,3]` :arrow_right: `6` | `foldr (+) 0 xs` |
 | `foldMap.sus` | :heavy_check_mark: | `[1,2,3]` :arrow_right: `12` | `foldr (+) 0 (map (*2) xs)`
 | `foldScanr.sus` | :heavy_check_mark: | Demonstration of composition | `sum (scanr (+) 0 xss)` |
 | `intToNat.sus` | N/A | Spec not yet done (ints to unary naturals) | `replicate n 0` |
