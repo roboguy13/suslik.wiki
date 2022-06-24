@@ -1,3 +1,4 @@
+Note: This could get out of sync with [[Main]]. First priority will go towards updating [[Main]].
 
 | Symbol | Meaning |
 | --- | --- |
