@@ -44,5 +44,5 @@ In the directory `examples/functional-specs`
 | `subseq.sus` | :x: | Uses `subseq_of` predicate. `[1,2,3,4]` :arrow_right: `[[1,2,3],[1,2],[1,3],[1],[2,3],[2],[3],[]]` |
 | `take.syn` | :grey_question: | Synthesized code seems incorrect | `take n xs` |
 | `zero-le7.sus` | :heavy_check_mark: | While this synthesizes something that is spec-correct, its behavior might be unexpected |
-| `zip.sus` | :x: | | `zip xs ys` |
-| `zipWith_add.sus` | :x: | | `zipWith (+) xs ys` |
+| `zip.sus` | :x: | `([1,2,3], [10,100,1000])` :arrow_right: `[[1,10], [2,100], [3,100]]` | `zip xs ys` |
+| `zipWith_add.sus` | :x: | `([1,2,3], [10,100,1000])` :arrow_right: `[11, 102, 1003]` | `zipWith (+) xs ys` |
