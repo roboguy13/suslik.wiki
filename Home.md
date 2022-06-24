@@ -39,7 +39,7 @@ In the directory `examples/functional-specs`
 | `natToInt.sus` | :heavy_check_mark: | "Unary naturals" to `int` (essentially a length function, using `foldI`) | `length xs` |
 | `replicate.sus` | :x: | | `replicate n 7` |
 | `running_sum.sus` | :large_orange_diamond: | Demonstrates `scanr` which partially working (see [this issue](https://github.com/roboguy13/suslik/issues/2)) | `scanr (+) 0 xs` |
-| `self_append.syn` | :x: | | `xs ++ xs` |
+| `self_append.syn` | :x: | `[1,2,3]` :arrow_right: `[1,2,3,1,2,3]` | `xs ++ xs` |
 | `spatial_append.syn` | :heavy_check_mark: | | `xs ++ ys` |
 | `subseq.sus` | :x: | Uses `subseq_of` predicate. `[1,2,3,4]` :arrow_right: `[[1,2,3],[1,2],[1,3],[1],[2,3],[2],[3],[]]` |
 | `take.syn` | :grey_question: | Synthesized code seems incorrect | `take n xs` |
