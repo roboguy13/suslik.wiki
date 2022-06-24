@@ -25,7 +25,7 @@ In the directory `examples/functional-specs`
 | `cons_map.syn` | :grey_question: | `(-23, [[1,2,3], [4,5,6]])` :arrow_right: `[[-23,1,2,3],[-23,4,5,6]]` | `map (x:)` |
 | `filter.sus` | :x: | | `filter (>7) xs` |
 | `fold.sus` | :heavy_check_mark: | `fold` list of `int`s into a single `int` | `foldr (+) 0 xs` |
-| `foldMap.sus` | :heavy_check_mark: | | `foldr (+) 0 (map (*2) xs)`
+| `foldMap.sus` | :heavy_check_mark: | `[1,2,3]` :arrow_right: `12` | `foldr (+) 0 (map (*2) xs)`
 | `foldScanr.sus` | :heavy_check_mark: | Demonstration of composition | `sum (scanr (+) 0 xss)` |
 | `intToNat.sus` | N/A | Spec not yet done (ints to unary naturals) | `replicate n 0` |
 | `map-times2.sus` | :heavy_check_mark: | The code is partially given in the file. Synthesis fills in the hole | `map (*2)` |
