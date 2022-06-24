@@ -29,7 +29,7 @@ In the directory `examples/functional-specs`
 | `foldScanr.sus` | :heavy_check_mark: | Demonstration of composition | `sum (scanr (+) 0 xss)` |
 | `intToNat.sus` | N/A | Spec not yet done (ints to unary naturals) | `replicate n 0` |
 | `map-times2.sus` | :heavy_check_mark: | The code is partially given in the file. Synthesis fills in the hole | `map (*2)` |
-| `map-sum.syn` | :heavy_check_mark: | | `map sum xss` |
+| `map-sum.syn` | :heavy_check_mark: | `[[1,2], [3,4]]` :arrow_right: `[3, 7]` | `map sum xss` |
 | `map_single.sus` | :heavy_check_mark: | `[1, 2, 3]` :arrow_right: `[[1], [2], [3]]` | `map (:[]) xs` |
 | `maximum.syn` | :heavy_check_mark: | | `maximum xs` |
 | `maximum_map_sum.syn` | :grey_question: | Synthesizes "incorrect" code (no summing) | `maximum (map sum xss)` |
