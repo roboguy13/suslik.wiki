@@ -37,7 +37,7 @@ In the directory `examples/functional-specs`
 | `min_height.sus` | N/A | Spec not yet done |
 | `mkSingletonList.sus` | :heavy_check_mark: | `7` :arrow_right: `[7]` | `x : []` |
 | `natToInt.sus` | :heavy_check_mark: | "Unary naturals" to `int` (essentially a length function, using `foldI`) | `length xs` |
-| `replicate.sus` | :x: | `(4, -2)` :arrow_right: `[-2, -2, -2, -2]` | `replicate n 7` |
+| `replicate.sus` | :x: | `4` :arrow_right: `[7, 7, 7, 7]` | `replicate n 7` |
 | `running_sum.sus` | :large_orange_diamond: | Demonstrates `scanr` which partially working (see [this issue](https://github.com/roboguy13/suslik/issues/2)) | `scanr (+) 0 xs` |
 | `self_append.syn` | :x: | `[1,2,3]` :arrow_right: `[1,2,3,1,2,3]` | `xs ++ xs` |
 | `spatial_append.syn` | :heavy_check_mark: | | `xs ++ ys` |
