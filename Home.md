@@ -41,7 +41,7 @@ In the directory `examples/functional-specs`
 | `running_sum.sus` | :large_orange_diamond: | Demonstrates `scanr` which partially working (see [this issue](https://github.com/roboguy13/suslik/issues/2)) | `scanr (+) 0 xs` |
 | `self_append.syn` | :x: | `[1,2,3]` :arrow_right: `[1,2,3,1,2,3]` | `xs ++ xs` |
 | `spatial_append.syn` | :heavy_check_mark: | | `xs ++ ys` |
-| `subseq.sus` | :x: | Uses `subseq_of` predicate. `[1,2,3,4]` :arrow_right: `[[1,2,3],[1,2],[1,3],[1],[2,3],[2],[3],[]]` |
+| `subseq.sus` | :x: | Uses `subseq_of` predicate. `[1,2,3,4]` :arrow_right: `[[1,2,3],[1,2],[1,3],[1],[2,3],[2],[3],[]]` | `foldr (\x xss -> map (x:) ++ xss) [[]]`
 | `take.syn` | :grey_question: | Synthesized code seems incorrect | `take n xs` |
 | `zero-le7.sus` | :heavy_check_mark: | While this synthesizes something that is spec-correct, its behavior might be unexpected |
 | `zip.sus` | :x: | `([1,2,3], [10,100,1000])` :arrow_right: `[[1,10], [2,100], [3,100]]` | `zip xs ys` |
