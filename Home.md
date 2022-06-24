@@ -5,7 +5,7 @@
 - [[Suslik bugs and limitations]]
 
 # Summary of functional specs status
-(summarized from [[here | Status of functional specs]])
+*(summarized from [[here | Status of functional specs]])*
 
 | Symbol | Meaning |
 | --- | --- |
