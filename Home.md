@@ -3,7 +3,6 @@
 - [[Motivation]]
 - [[Bigger Examples]]
 - [[Suslik bugs and limitations]]
-- [[Status of functional specs]]
 
 # Summary of functional specs status
 (summarized from [[here | Status of functional specs]])
