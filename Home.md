@@ -35,7 +35,7 @@ In the directory `examples/functional-specs`
 | `maximum_map_sum.syn` | :grey_question: | Synthesizes "incorrect" code (no summing) | `maximum (map sum xss)` |
 | `maximum_map_sum_seq.sus` | :heavy_check_mark: | Demonstration of composition | `maximum (map sum xss)` |
 | `min_height.sus` | N/A | Spec not yet done |
-| `mkSingletonList.sus` | :heavy_check_mark: | `7` :arrowright: `[7]` | `x : []` |
+| `mkSingletonList.sus` | :heavy_check_mark: | `7` :arrow_right: `[7]` | `x : []` |
 | `natToInt.sus` | :heavy_check_mark: | "Unary naturals" to `int` (essentially a length function, using `foldI`) | `length xs` |
 | `replicate.sus` | :x: | | `replicate n 7` |
 | `running_sum.sus` | :large_orange_diamond: | Demonstrates `scanr` which partially working (see [this issue](https://github.com/roboguy13/suslik/issues/2)) | `scanr (+) 0 xs` |
