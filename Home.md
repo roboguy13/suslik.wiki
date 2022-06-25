@@ -50,12 +50,13 @@ In the directory `examples/functional-specs`
 
 ## Intermediate language
 
-    top-level ::= ε | def top-level
+    top-level ::= ε | def top-level | ty-decl top-level
     n ::= 0 | 1 | 2 | ...
     e ::= n | v | let v = e in e | e e | e op e | comb
     op ::= + | * | . | ...
     args ::= ε | v args
     def ::= v args := e | v args := ??
+    ty-decl ::= v : ty
 
 where the `.` operator is function composition and `comb` is the list of combinators and primitives (TODO: Organize):
 
