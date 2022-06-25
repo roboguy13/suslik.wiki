@@ -50,6 +50,7 @@ In the directory `examples/functional-specs`
 
 ## Intermediate language
 
+    top-level ::= ε | def top-level
     n ::= 0 | 1 | 2 | ...
     e ::= n | v | let v = e in e | e e | e op e | comb
     op ::= + | * | . | ...
