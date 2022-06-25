@@ -45,3 +45,37 @@ In the directory `examples/functional-specs`
 | `zero-le7.sus` | :heavy_check_mark: | While this synthesizes something that is spec-correct, its behavior might be unexpected |
 | `zip.sus` | :x: | `([1,2,3], [10,100,1000])` :arrow_right: `[[1,10], [2,100], [3,100]]` | `zip xs ys` |
 | `zipWith_add.sus` | :x: | `([1,2,3], [10,100,1000])` :arrow_right: `[11, 102, 1003]` | `zipWith (+) xs ys` |
+
+# Structure of "fun-SuSLik" and the intermediate language
+
+## Intermediate language
+
+    n ::= 0 | 1 | 2 | ...
+    e ::= n | v | let v = e in e | e e | e op e | comb
+    op ::= + | * | . | ...
+
+where the `.` operator is function composition and `comb` is the list of combinators (TODO: Organize):
+
+    foldr : (a -> b -> b) -> b -> List a -> b
+    scanr : (a -> b -> b) -> b -> List a -> List b
+    map : Functor f => (a -> b) -> f a -> f b
+    (::) : a -> List a -> List a
+    [] : List a
+    fst : Pair a b -> a
+    snd : Pair a b -> b
+    pair : a -> b -> Pair a b
+    dup : a -> Pair a a
+    swap : Pair a b -> Pair b a
+    unmaybe : Maybe a -> a -> a
+    Just : a -> Maybe a
+    Nothing : Maybe a
+    uncons : List a -> Maybe (Pair a (List a))
+
+# Examples translated to "fun-SuSLik"
+
+| Status | Haskell | fun-SuSLik
+| --- | --- | --- |
+| :book: | `xs ++ ys` | `foldr (::) xs ys`
+| :book: | `concat xs` | `foldr (++) [] xs`
+| :book: | `filter (>7) xs` | `foldr (\x acc -> if x > 7 then x :: acc else acc) [] xs`
+| :book: | `sum xs` | `foldr (+) 0 xs`
