@@ -54,7 +54,7 @@ In the directory `examples/functional-specs`
     e ::= n | v | let v = e in e | e e | e op e | comb
     op ::= + | * | . | ...
 
-where the `.` operator is function composition and `comb` is the list of combinators (TODO: Organize):
+where the `.` operator is function composition and `comb` is the list of combinators and primitives (TODO: Organize):
 
     foldr : (a -> b -> b) -> b -> List a -> b
     scanr : (a -> b -> b) -> b -> List a -> List b
@@ -70,6 +70,9 @@ where the `.` operator is function composition and `comb` is the list of combina
     Just : a -> Maybe a
     Nothing : Maybe a
     uncons : List a -> Maybe (Pair a (List a))
+    True : Bool
+    False : Bool
+    ifThenElse : Bool -> a -> a -> a
 
 # Examples translated to "fun-SuSLik"
 
@@ -77,5 +80,5 @@ where the `.` operator is function composition and `comb` is the list of combina
 | --- | --- | --- |
 | :book: | `xs ++ ys` | `foldr (::) xs ys`
 | :book: | `concat xs` | `foldr (++) [] xs`
-| :book: | `filter (>7) xs` | `foldr (\x acc -> if x > 7 then x :: acc else acc) [] xs`
+| :book: | `filter (>7) xs` | `foldr (\x acc -> ifThenElse (x > 7) (x :: acc) acc) [] xs`
 | :book: | `sum xs` | `foldr (+) 0 xs`
