@@ -55,7 +55,7 @@ In the directory `examples/functional-specs`
     e ::= n | v | let v = e in e | e e | e op e | comb
     op ::= + | * | . | ...
     args ::= ε | v args
-    def ::= v args := e
+    def ::= v args := e | v args := ??
 
 where the `.` operator is function composition and `comb` is the list of combinators and primitives (TODO: Organize):
 
