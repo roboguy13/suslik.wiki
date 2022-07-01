@@ -82,7 +82,7 @@ where the `.` operator is function composition and `comb` is the list of combina
 
 | Status | Haskell | fun-SuSLik | Spec |
 | --- | --- | --- | --- |
-| :book: :large_orange_diamond: | `xs ++ ys` | `foldr cons ys xs` | foldr f e (app xs ys) = foldr f (foldr f e ys) xs |
+| :book: :large_orange_diamond: | `xs ++ ys` | `foldr cons ys xs` | `foldr f e (app xs ys) = foldr f (foldr f e ys) xs` |
 | :book: :large_orange_diamond: | `map sum` | `map sum` | ... |
 | :book: :large_orange_diamond: | `reverse` | ... | `rev (append xs ys) = append (rev ys) (rev xs) & rev (rev xs) = xs` |
 | :book: :large_orange_diamond: | `sort` | ... | `(srt . srt) = srt & srt = flatten . mkTree` |
