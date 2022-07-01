@@ -80,9 +80,13 @@ where the `.` operator is function composition and `comb` is the list of combina
 
 # Examples translated to "fun-SuSLik"
 
-| Status | Haskell | fun-SuSLik
-| --- | --- | --- |
-| :book: | `xs ++ ys` | `foldr (::) xs ys`
-| :book: | `concat xs` | `foldr (++) [] xs`
+| Status | Haskell | fun-SuSLik | Spec |
+| --- | --- | --- | --- |
+| :book: :large_orange_diamond: | `xs ++ ys` | `foldr cons ys xs` | foldr f e (app xs ys) = foldr f (foldr f e ys) xs |
+| :book: :large_orange_diamond: | `map sum` | `map sum` | ... |
+| :book: :large_orange_diamond: | `reverse` | ... | `rev (append xs ys) = append (rev ys) (rev xs) & rev (rev xs) = xs` |
+| :book: :large_orange_diamond: | `sort` | ... | `(srt . srt) = srt & srt = flatten . mkTree` |
+| :book: :large_orange_diamond: | `subseqs` | `foldr (\x xss -> append (map (cons x) xss) xss) [[]]` | `implies (ifElemThenBefore x y zs) (all (ifElemThenBefore x y) (subseqs zs))`
+| :book: | `concat xs` | `foldr append [] xs`
 | :book: | `filter (>7) xs` | `foldr (\x acc -> ifThenElse (x > 7) (x :: acc) acc) [] xs`
 | :book: | `sum xs` | `foldr (+) 0 xs`
