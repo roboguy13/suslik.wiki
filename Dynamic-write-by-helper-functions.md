@@ -19,10 +19,12 @@ void f (int v1, loc y, loc x)
 ```
 
 ## The new synthesis rule
-
-————————————————————
-{<ψ ; <x,a> :-> e * P} ~> 
+```
+{<ψ ; P} ~> {Φ ; Q}| c
+—————————————————————————————————————————————————————————————————
+{<ψ ; <x,a> :-> e * P} ~> {Φ ; func f(...,x) * Q}| f(...,x); c
+```
 ## Restriction of the helper functions
 * Pure function: the helper functions should not modify other location.
-TODO: detection when parsing
+**TODO: detection when parsing**
 
