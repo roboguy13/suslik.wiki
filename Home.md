@@ -22,7 +22,7 @@ In the directory `examples/functional-specs`
 | `append.sus` | :heavy_check_mark: | `([1,2,3], [10,100,1000])` :arrow_right: `[1,2,3,10,100,1000]` | `xs ++ ys` |
 | `concat.sus` | :heavy_check_mark: | Flatten a list of lists into a list | `concat xs` |
 | `cons_map.syn` | :grey_question: | `(-23, [[1,2,3], [4,5,6]])` :arrow_right: `[[-23,1,2,3],[-23,4,5,6]]` | `map (x:)` |
-| `filter.sus` | :x: | | `filter (>7) xs` |
+| `filter.sus` | :x: | Limitation: AbduceBranch only generates the conditions where both lhs and rhs are variables. | `filter (>7) xs` |
 | `fold.sus` | :heavy_check_mark: | *(can only produce a single `int`)* `[1,2,3]` :arrow_right: `6` | `foldr (+) 0 xs` |
 | `foldMap.sus` | :heavy_check_mark: | `[1,2,3]` :arrow_right: `12` | `foldr (+) 0 (map (*2) xs)`
 | `foldScanr.sus` | :heavy_check_mark: | Demonstration of composition | `sum (scanr (+) 0 xss)` |
