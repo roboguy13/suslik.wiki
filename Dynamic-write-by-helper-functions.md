@@ -20,14 +20,14 @@ void f (int v1, loc y, loc x)
 
 ## The new synthesis rule
 ```
-{<ψ ; P} --> {Φ ; Q}| c
+{ψ ; P} --> {Φ ; Q}| c
 —————————————————————————————————————————————————————————————————
-{<ψ ; x :-> e * P} --> {Φ ; func f(...,x) * Q}| f(...,x); c
+{ψ ; x :-> e * P} --> {Φ ; func f(...,x) * Q}| f(...,x); c
 ```
 ```
-{<ψ ; x :-> e2 * P} --> {Φ ; Q}| c
+{ψ ; x :-> e2 * P} --> {Φ ; Q}| c
 —————————————————————————————————————————————————————————————————
-{<ψ ; x :-> e1 * P} --> {Φ ; x :~> e2 * Q}| f(...,x); c
+{ψ ; x :-> e1 * P} --> {Φ ; x :~> e2 * Q}| f(...,x); c
 ```
 ## Restriction of the helper functions
 * Pure function: the helper functions should not modify other location.
